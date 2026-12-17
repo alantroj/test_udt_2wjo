@@ -23,3 +23,14 @@
 .category-soon{color:#dce8f1;font-size:13px;font-weight:650;white-space:nowrap;opacity:.85}
 @media(max-width:760px){.top{align-items:flex-start;flex-direction:column}.category-nav{justify-content:flex-start;width:100%;gap:7px 12px}.category-dropdown summary{padding:7px 9px}.category-soon{font-size:12px}}
 @media(max-width:420px){.category-nav{align-items:flex-start}.category-soon{white-space:normal}}
+
+/* Tryb nauki: wyszukiwanie, ujawnianie odpowiedzi i stronicowanie */
+.study-search{margin:22px 0 24px;padding:16px;background:#f7fafc;border:1px solid var(--line);border-radius:12px}
+.study-search label{display:block;font-weight:750;margin-bottom:7px}
+.study-search input{width:100%;padding:13px 14px;border:1px solid #bdcbd6;border-radius:9px;font:inherit;background:#fff;color:var(--ink);outline-offset:2px}
+.study-search input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #245b8620}
+.search-info{font-size:13px;color:var(--muted);margin-top:7px}
+.study-option.correct{background:#e2f4e9;border:1px solid #58a879;color:#145c38;font-weight:750}
+.reveal-answer{margin-top:12px}
+.study-question{margin-bottom:18px}
+.study-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
