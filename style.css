@@ -67,3 +67,9 @@
 body.password-locked{overflow:hidden}
 
 body.password-locked main{visibility:hidden}
+
+
+/* Logo i nazwa DELVE prowadzą do strony firmowej */
+.brand-link{color:inherit;text-decoration:none;padding:6px 10px;margin:-6px -10px;border-radius:10px;transition:background .18s ease,box-shadow .18s ease}
+.brand-link:hover,.brand-link:focus-visible{background:#ffffff20;box-shadow:0 0 0 1px #ffffff55;outline:none}
+.brand-link:focus-visible{box-shadow:0 0 0 3px #ffffff80}
