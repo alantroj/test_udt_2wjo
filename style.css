@@ -53,3 +53,15 @@
 .suggestion-item{display:block;width:100%;padding:11px 14px;text-align:left;background:#fff;border:0;border-bottom:1px solid #edf1f4;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
 .suggestion-item:hover{background:var(--pale);color:var(--navy)}
 .suggestion-empty{padding:12px 14px;color:var(--muted);font-size:14px}
+
+
+/* Prosta blokada dostępu do zawartości (warstwa interfejsu) */
+.password-gate{position:fixed;left:0;right:0;bottom:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(9,24,38,.78);backdrop-filter:blur(5px)}
+.password-dialog{width:min(100%,420px);padding:30px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 20px 60px #0005;text-align:center}
+.password-dialog h2{margin:0 0 8px;color:var(--navy);font-size:24px}
+.password-dialog p{margin:0 0 18px;color:var(--muted)}
+.password-dialog input{display:block;width:100%;padding:13px 14px;border:1px solid #bdcbd6;border-radius:9px;font:inherit;margin-bottom:12px}
+.password-dialog input:focus{outline:3px solid #245b8628;border-color:var(--blue)}
+.password-dialog button{width:100%}
+.password-error{min-height:22px;margin-top:10px;color:var(--red);font-size:13px}
+body.password-locked{overflow:hidden}
