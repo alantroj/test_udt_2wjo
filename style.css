@@ -34,3 +34,14 @@
 .reveal-answer{margin-top:12px}
 .study-question{margin-bottom:18px}
 .study-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* Drobne poprawki widoku wyszukiwarki i listy wyników */
+.study-search{position:relative;margin:22px 0 26px;padding:20px 22px;background:#f7fafc;border:1px solid var(--line);border-radius:14px}
+.study-search input{display:block;width:min(100%,680px);min-width:min(100%,520px);max-width:100%;font-size:16px}
+.search-suggestions{width:min(100%,680px);max-height:360px;overflow:auto;margin-top:8px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 24px #17324d18}
+.suggestion-item{display:block;width:100%;padding:11px 13px;text-align:left;background:#fff;border:0;border-bottom:1px solid #edf1f4;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.suggestion-item:last-child{border-bottom:0}
+.suggestion-item:hover{background:var(--pale);color:var(--navy)}
+.suggestion-empty{padding:12px 14px;color:var(--muted);font-size:14px}
+.study-question.search-target{outline:3px solid #8bb8d6;outline-offset:2px;transition:outline-color .3s}
+@media(max-width:600px){.study-search{padding:15px}.study-search input{min-width:0;width:100%}}
