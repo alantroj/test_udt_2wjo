@@ -73,3 +73,9 @@ body.password-locked main{visibility:hidden}
 .brand-link{color:inherit;text-decoration:none;padding:6px 10px;margin:-6px -10px;border-radius:10px;transition:background .18s ease,box-shadow .18s ease}
 .brand-link:hover,.brand-link:focus-visible{background:#ffffff20;box-shadow:0 0 0 1px #ffffff55;outline:none}
 .brand-link:focus-visible{box-shadow:0 0 0 3px #ffffff80}
+
+
+/* Blokada obejmuje caly ekran, w tym pasek nawigacji */
+.password-gate{top:0;z-index:99999;}
+body.password-locked .top{pointer-events:none;}
+body.password-locked{touch-action:none;}
