@@ -65,3 +65,5 @@
 .password-dialog button{width:100%}
 .password-error{min-height:22px;margin-top:10px;color:var(--red);font-size:13px}
 body.password-locked{overflow:hidden}
+
+body.password-locked main{visibility:hidden}
