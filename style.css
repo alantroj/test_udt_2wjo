@@ -45,3 +45,11 @@
 .suggestion-empty{padding:12px 14px;color:var(--muted);font-size:14px}
 .study-question.search-target{outline:3px solid #8bb8d6;outline-offset:2px;transition:outline-color .3s}
 @media(max-width:600px){.study-search{padding:15px}.study-search input{min-width:0;width:100%}}
+
+/* Większy odstęp pod wyszukiwarką oraz zawsze widoczna lista dopasowań */
+.study-search{margin-bottom:72px}
+.search-suggestions{display:none;width:100%;max-width:760px;max-height:420px;overflow-y:auto;margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 24px #17324d18}
+.study-list{margin-top:0}
+.suggestion-item{display:block;width:100%;padding:11px 14px;text-align:left;background:#fff;border:0;border-bottom:1px solid #edf1f4;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.suggestion-item:hover{background:var(--pale);color:var(--navy)}
+.suggestion-empty{padding:12px 14px;color:var(--muted);font-size:14px}
