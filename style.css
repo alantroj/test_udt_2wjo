@@ -113,3 +113,5 @@ body.password-locked{touch-action:none;}
 .image-close{position:absolute;top:16px;right:20px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:#172b3a;font-size:20px;font-weight:900;cursor:pointer}
 body.image-open{overflow:hidden}
 @media(max-width:560px){.test-question{padding:14px}.test-question .question{font-size:18px}.test-question .question-image{max-height:320px}.result-message{font-size:19px}.review-item{padding:13px}}
+
+.question-image,.review-image{width:auto;height:auto;cursor:zoom-in}
