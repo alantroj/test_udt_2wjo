@@ -1344,9 +1344,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Budowa i układy wózka",
-    "image": "assets/crops/q75.svg",
+    "image": "assets/pages/cz1-strona-012.jpg",
     "answer_status": "excel",
-    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta."
+    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
+    "image_crop": {
+      "x": 52,
+      "y": 269,
+      "width": 104,
+      "height": 92
+    }
   },
   {
     "id": 76,
@@ -1362,9 +1368,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Budowa i układy wózka",
-    "image": "assets/crops/q76.svg",
+    "image": "assets/pages/cz1-strona-012.jpg",
     "answer_status": "excel",
-    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta."
+    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
+    "image_crop": {
+      "x": 51,
+      "y": 471,
+      "width": 96,
+      "height": 79
+    }
   },
   {
     "id": 77,
@@ -1380,9 +1392,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Budowa i układy wózka",
-    "image": "assets/crops/q77.svg",
+    "image": "assets/pages/cz1-strona-012.jpg",
     "answer_status": "excel",
-    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta."
+    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
+    "image_crop": {
+      "x": 63,
+      "y": 661,
+      "width": 97,
+      "height": 97
+    }
   },
   {
     "id": 78,
@@ -1398,9 +1416,15 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Pozostałe zagadnienia",
-    "image": "assets/crops/q78.svg",
+    "image": "assets/pages/cz1-strona-013.jpg",
     "answer_status": "excel",
-    "explanation": "Wskazana odpowiedź odpowiada zasadzie opisanej w pytaniu: temperatury cieczy chłodzącej. W praktyce należy stosować instrukcję eksploatacji urządzenia i obowiązujące wymagania dozoru technicznego."
+    "explanation": "Wskazana odpowiedź odpowiada zasadzie opisanej w pytaniu: temperatury cieczy chłodzącej. W praktyce należy stosować instrukcję eksploatacji urządzenia i obowiązujące wymagania dozoru technicznego.",
+    "image_crop": {
+      "x": 125,
+      "y": 77,
+      "width": 110,
+      "height": 46
+    }
   },
   {
     "id": 79,
@@ -1416,9 +1440,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Budowa i układy wózka",
-    "image": "assets/crops/q79.svg",
+    "image": "assets/pages/cz1-strona-013.jpg",
     "answer_status": "excel",
-    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta."
+    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
+    "image_crop": {
+      "x": 74,
+      "y": 262,
+      "width": 99,
+      "height": 98
+    }
   },
   {
     "id": 80,
@@ -1434,9 +1464,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Budowa i układy wózka",
-    "image": "assets/crops/q80.svg",
+    "image": "assets/pages/cz1-strona-013.jpg",
     "answer_status": "excel",
-    "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
+    "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący.",
+    "image_crop": {
+      "x": 84,
+      "y": 466,
+      "width": 152,
+      "height": 71
+    }
   },
   {
     "id": 81,
@@ -1452,9 +1488,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Budowa i układy wózka",
-    "image": "assets/crops/q81.svg",
+    "image": "assets/pages/cz1-strona-013.jpg",
     "answer_status": "excel",
-    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta."
+    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
+    "image_crop": {
+      "x": 55,
+      "y": 638,
+      "width": 110,
+      "height": 93
+    }
   },
   {
     "id": 82,
@@ -1470,9 +1512,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Budowa i układy wózka",
-    "image": "assets/crops/q82.svg",
+    "image": "assets/pages/cz1-strona-014.jpg",
     "answer_status": "excel",
-    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta."
+    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
+    "image_crop": {
+      "x": 50,
+      "y": 36,
+      "width": 98,
+      "height": 86
+    }
   },
   {
     "id": 83,
@@ -1488,9 +1536,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Budowa i układy wózka",
-    "image": "assets/crops/q83.svg",
+    "image": "assets/pages/cz1-strona-014.jpg",
     "answer_status": "excel",
-    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta."
+    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
+    "image_crop": {
+      "x": 51,
+      "y": 226,
+      "width": 98,
+      "height": 95
+    }
   },
   {
     "id": 84,
@@ -1506,9 +1560,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Budowa i układy wózka",
-    "image": "assets/crops/q84.svg",
+    "image": "assets/pages/cz1-strona-014.jpg",
     "answer_status": "excel",
-    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta."
+    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
+    "image_crop": {
+      "x": 56,
+      "y": 434,
+      "width": 87,
+      "height": 80
+    }
   },
   {
     "id": 85,
@@ -1524,9 +1584,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Budowa i układy wózka",
-    "image": "assets/crops/q85.svg",
+    "image": "assets/pages/cz1-strona-014.jpg",
     "answer_status": "excel",
-    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta."
+    "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
+    "image_crop": {
+      "x": 59,
+      "y": 629,
+      "width": 90,
+      "height": 90
+    }
   },
   {
     "id": 86,
@@ -4382,8 +4448,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q251.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-039.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 533,
+      "width": 477,
+      "height": 259
+    }
   },
   {
     "id": 252,
@@ -4399,8 +4471,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q252.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-040.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 162,
+      "width": 477,
+      "height": 259
+    }
   },
   {
     "id": 253,
@@ -4416,8 +4494,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q253.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-041.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 39,
+      "width": 477,
+      "height": 259
+    }
   },
   {
     "id": 254,
@@ -4433,8 +4517,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q254.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-041.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 446,
+      "width": 477,
+      "height": 259
+    }
   },
   {
     "id": 255,
@@ -4450,8 +4540,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q255.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-042.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 54,
+      "width": 477,
+      "height": 259
+    }
   },
   {
     "id": 256,
@@ -4467,8 +4563,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q256.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-042.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 461,
+      "width": 477,
+      "height": 322
+    }
   },
   {
     "id": 257,
@@ -4484,8 +4586,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q257.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-043.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 69,
+      "width": 477,
+      "height": 321
+    }
   },
   {
     "id": 258,
@@ -4501,8 +4609,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q258.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-043.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 491,
+      "width": 477,
+      "height": 322
+    }
   },
   {
     "id": 259,
@@ -4518,8 +4632,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q259.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-044.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 99,
+      "width": 477,
+      "height": 321
+    }
   },
   {
     "id": 260,
@@ -4535,8 +4655,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q260.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-044.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 506,
+      "width": 477,
+      "height": 259
+    }
   },
   {
     "id": 261,
@@ -4552,8 +4678,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q261.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-045.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 177,
+      "width": 477,
+      "height": 321
+    }
   },
   {
     "id": 262,
@@ -4569,8 +4701,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q262.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-046.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 39,
+      "width": 477,
+      "height": 321
+    }
   },
   {
     "id": 263,
@@ -4586,8 +4724,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q263.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-046.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 461,
+      "width": 477,
+      "height": 322
+    }
   },
   {
     "id": 264,
@@ -4603,8 +4747,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q264.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-047.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 84,
+      "width": 477,
+      "height": 321
+    }
   },
   {
     "id": 265,
@@ -4620,8 +4770,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q265.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-047.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 491,
+      "width": 477,
+      "height": 259
+    }
   },
   {
     "id": 266,
@@ -4637,8 +4793,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q266.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-048.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 177,
+      "width": 477,
+      "height": 321
+    }
   },
   {
     "id": 267,
@@ -4654,8 +4816,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q267.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-049.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 39,
+      "width": 477,
+      "height": 321
+    }
   },
   {
     "id": 268,
@@ -4671,8 +4839,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q268.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-049.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 446,
+      "width": 477,
+      "height": 322
+    }
   },
   {
     "id": 269,
@@ -4688,8 +4862,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q269.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-050.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 69,
+      "width": 477,
+      "height": 321
+    }
   },
   {
     "id": 270,
@@ -4705,8 +4885,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q270.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-050.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 491,
+      "width": 477,
+      "height": 259
+    }
   },
   {
     "id": 271,
@@ -4722,8 +4908,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q271.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-051.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 177,
+      "width": 477,
+      "height": 321
+    }
   },
   {
     "id": 272,
@@ -4739,8 +4931,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q272.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-052.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 39,
+      "width": 477,
+      "height": 321
+    }
   },
   {
     "id": 273,
@@ -4756,8 +4954,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q273.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-052.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 461,
+      "width": 477,
+      "height": 322
+    }
   },
   {
     "id": 274,
@@ -4773,8 +4977,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q274.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-053.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 69,
+      "width": 477,
+      "height": 321
+    }
   },
   {
     "id": 275,
@@ -4790,8 +5000,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q275.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-053.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 491,
+      "width": 477,
+      "height": 322
+    }
   },
   {
     "id": 276,
@@ -4807,8 +5023,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q276.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-054.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 30,
+      "y": 177,
+      "width": 477,
+      "height": 259
+    }
   },
   {
     "id": 277,
@@ -4824,8 +5046,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q277.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-054.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 567,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 278,
@@ -4841,8 +5069,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q278.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-055.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 144,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 279,
@@ -4858,8 +5092,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q279.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-055.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 504,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 280,
@@ -4875,8 +5115,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q280.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-056.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 66,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 281,
@@ -4892,8 +5138,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q281.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-056.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 425,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 282,
@@ -4909,8 +5161,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q282.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-057.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 21,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 283,
@@ -4926,8 +5184,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q283.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-057.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 380,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 284,
@@ -4943,8 +5207,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q284.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-058.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 21,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 285,
@@ -4960,8 +5230,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q285.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-058.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 380,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 286,
@@ -4977,8 +5253,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q286.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-059.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 21,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 287,
@@ -4994,8 +5276,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q287.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-059.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 380,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 288,
@@ -5011,8 +5299,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q288.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-060.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 21,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 289,
@@ -5028,8 +5322,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q289.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-060.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 380,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 290,
@@ -5045,8 +5345,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q290.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-061.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 21,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 291,
@@ -5062,8 +5368,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q291.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-061.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 380,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 292,
@@ -5079,8 +5391,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q292.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-062.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 27,
+      "y": 21,
+      "width": 485,
+      "height": 220
+    }
   },
   {
     "id": 293,
@@ -5096,8 +5414,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q293.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-062.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 294,
@@ -5113,8 +5437,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q294.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-063.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 295,
@@ -5130,8 +5460,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q295.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-063.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 296,
@@ -5147,8 +5483,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q296.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-064.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 297,
@@ -5164,8 +5506,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q297.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-064.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 298,
@@ -5181,8 +5529,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q298.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-065.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 299,
@@ -5198,8 +5552,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q299.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-065.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 300,
@@ -5215,8 +5575,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q300.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-066.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 301,
@@ -5232,8 +5598,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q301.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-066.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 302,
@@ -5249,8 +5621,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q302.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-067.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 303,
@@ -5266,8 +5644,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q303.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-067.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 304,
@@ -5283,8 +5667,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q304.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-068.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 305,
@@ -5300,8 +5690,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q305.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-068.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 306,
@@ -5317,8 +5713,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q306.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-069.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 307,
@@ -5334,8 +5736,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q307.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-069.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 308,
@@ -5351,8 +5759,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q308.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-070.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 309,
@@ -5368,8 +5782,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q309.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-070.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 310,
@@ -5385,8 +5805,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q310.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-071.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 311,
@@ -5402,8 +5828,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q311.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-071.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 312,
@@ -5419,8 +5851,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q312.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-072.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 313,
@@ -5436,8 +5874,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q313.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-072.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 314,
@@ -5453,8 +5897,14 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q314.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-073.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 315,
@@ -5470,8 +5920,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q315.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-073.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 316,
@@ -5487,8 +5943,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q316.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-074.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 317,
@@ -5504,8 +5966,14 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q317.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-074.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 318,
@@ -5521,8 +5989,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q318.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-075.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 319,
@@ -5538,8 +6012,14 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q319.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-075.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 320,
@@ -5555,8 +6035,14 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "assets/crops/q320.svg",
-    "answer_status": "excel"
+    "image": "assets/pages/cz1-strona-076.jpg",
+    "answer_status": "excel",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    }
   },
   {
     "id": 321,
