@@ -126,3 +126,31 @@ body.image-open{overflow:hidden}
 .search-clear-button{right:51px;background:#e8eef2;color:var(--navy);font-size:25px;line-height:1}
 .search-clear-button:hover{background:#dce5ec}
 .search-icon-button:focus-visible,.search-clear-button:focus-visible{outline:3px solid #8bb8d6;outline-offset:2px}
+
+/* Paleta DELVE: granat, morski błękit i ciepły akcent */
+:root{--navy:#12324a;--blue:#167c91;--pale:#edf4f5;--line:#d5e1e4;--ink:#1b303a;--muted:#60747b;--green:#18734f;--red:#b54443}
+body{background:#f3f6f5;color:var(--ink)}
+.top{background:#12324a;box-shadow:0 3px 14px #102b3b24}
+h1,.question-number,.review-title,.letter{color:var(--navy)}
+.eyebrow{color:#167c91}
+.primary{background:#12324a;color:#fff}
+.primary:hover{background:#1b526c}
+.secondary{background:#e5eff0;color:#12324a}
+.progress div{background:#167c91}
+.answer:hover{border-color:#79aeb5;background:#f4f9f9}
+.answer.selected,.test-question .answer.selected{border-color:#167c91;background:#edf6f6}
+.study-search{background:#f1f6f6;border-color:#d5e1e4}
+.study-search input:focus{border-color:#167c91;box-shadow:0 0 0 3px #167c9122}
+.search-icon-button{background:#167c91;color:#fff}
+.search-icon-button:hover{background:#116879}
+.search-clear-button{background:#e4eded;color:#12324a}
+.search-clear-button:hover{background:#d6e4e5}
+.nav-link.active,.nav-link:hover,.category-dropdown[open] summary,.category-dropdown summary:hover{background:#ffffff24}
+.dropdown-menu a:hover,.suggestion-item:hover{background:#edf4f5;color:#12324a}
+.study-question.search-target{outline-color:#65aab1}
+.score{background:#edf4f5}
+.score strong{color:#12324a}
+.score span{color:#167c91}
+.answer.correct,.review-option.correct{background:#eaf5ef}
+.feedback-good{background:#eaf5ef;border-color:#b9d8c8}
+.password-dialog input:focus{outline-color:#167c9128;border-color:#167c91}
