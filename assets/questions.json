@@ -65,7 +65,7 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 1,
     "needs_illustration": false,
-    "correct": "d",
+    "correct": "a",
     "category": "Przepisy i dozór techniczny",
     "image": null,
     "answer_status": "excel",
@@ -1879,7 +1879,7 @@
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Oznaczenie widły określa jej dopuszczalne obciążenie oraz odległość środka ciężkości ładunku od czoła widły. Dla pary jednakowych wideł wartości obciążenia można zsumować, o ile zachowane są warunki producenta."
   },
   {
@@ -1894,10 +1894,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 17,
     "needs_illustration": false,
-    "correct": "b",
+    "correct": "c",
     "category": "Pozostałe zagadnienia",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Wskazana odpowiedź odpowiada zasadzie opisanej w pytaniu: tylko przez konserwującego lub zakład posiadający uprawnienia do modernizacji. W praktyce należy stosować instrukcję eksploatacji urządzenia i obowiązujące wymagania dozoru technicznego."
   },
   {
@@ -1915,7 +1915,7 @@
     "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
   {
@@ -1933,7 +1933,7 @@
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Udźwig zależy od konfiguracji wózka, położenia środka ciężkości ładunku, wysokości podnoszenia i zastosowanego osprzętu. Nie wolno przekraczać wartości dopuszczalnej określonej dla danej konfiguracji."
   },
   {
@@ -1951,7 +1951,7 @@
     "correct": "a",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
   {
@@ -1969,7 +1969,7 @@
     "correct": "b",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Opony należy oceniać według wskaźników zużycia przewidzianych przez producenta. Uszkodzenia lub zużycie poniżej granicy dopuszczalnej mogą pogorszyć przyczepność i stabilność wózka."
   },
   {
@@ -1987,7 +1987,7 @@
     "correct": "c",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
   {
@@ -2005,7 +2005,7 @@
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Udźwig zależy od konfiguracji wózka, położenia środka ciężkości ładunku, wysokości podnoszenia i zastosowanego osprzętu. Nie wolno przekraczać wartości dopuszczalnej określonej dla danej konfiguracji."
   },
   {
@@ -2023,7 +2023,7 @@
     "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
   {
@@ -2041,7 +2041,7 @@
     "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
   {
@@ -2059,7 +2059,7 @@
     "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
   {
@@ -2077,7 +2077,7 @@
     "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
   {
@@ -2095,7 +2095,7 @@
     "correct": "a",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
   {
@@ -2113,7 +2113,7 @@
     "correct": "d",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
   {
@@ -2131,7 +2131,7 @@
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Zasada ta ma ograniczyć ryzyko wypadku i ochronić operatora oraz osoby znajdujące się w otoczeniu wózka. W sytuacji zagrożenia należy przerwać pracę i postępować zgodnie z instrukcją oraz procedurami zakładowymi."
   },
   {
@@ -2149,7 +2149,7 @@
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Zasada ta ma ograniczyć ryzyko wypadku i ochronić operatora oraz osoby znajdujące się w otoczeniu wózka. W sytuacji zagrożenia należy przerwać pracę i postępować zgodnie z instrukcją oraz procedurami zakładowymi."
   },
   {
@@ -2167,7 +2167,7 @@
     "correct": "c",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
   {
@@ -2185,7 +2185,7 @@
     "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
   {
@@ -2203,7 +2203,7 @@
     "correct": "c",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
   {
@@ -2221,7 +2221,7 @@
     "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "wstepny",
+    "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
   {
@@ -2236,10 +2236,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 19,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 122,
@@ -2253,10 +2253,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 20,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 123,
@@ -2270,10 +2270,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 20,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 124,
@@ -2287,10 +2287,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 20,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Pozostałe zagadnienia",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 125,
@@ -2304,10 +2304,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 20,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 126,
@@ -2321,10 +2321,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 20,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 127,
@@ -2338,10 +2338,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 20,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 128,
@@ -2355,10 +2355,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 20,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Pozostałe zagadnienia",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 129,
@@ -2372,10 +2372,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 21,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Pozostałe zagadnienia",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 130,
@@ -2389,10 +2389,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 21,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 131,
@@ -2406,10 +2406,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 21,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Pozostałe zagadnienia",
     "image": "assets/pages/cz1-strona-021.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 132,
@@ -2423,10 +2423,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 21,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Budowa i układy wózka",
     "image": "assets/pages/cz1-strona-021.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 133,
@@ -2440,10 +2440,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 21,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 134,
@@ -2457,10 +2457,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 21,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 135,
@@ -2474,10 +2474,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 22,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 136,
@@ -2491,10 +2491,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 22,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 137,
@@ -2508,10 +2508,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 22,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 138,
@@ -2525,10 +2525,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 22,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 139,
@@ -2542,10 +2542,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 22,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 140,
@@ -2559,10 +2559,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 22,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 141,
@@ -2576,10 +2576,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 23,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 142,
@@ -2593,10 +2593,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 23,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 143,
@@ -2610,10 +2610,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 23,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 144,
@@ -2627,10 +2627,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 23,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 145,
@@ -2644,10 +2644,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 23,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 146,
@@ -2661,10 +2661,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 23,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 147,
@@ -2678,10 +2678,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 23,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Przepisy i dozór techniczny",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 148,
@@ -2695,10 +2695,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 24,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Przepisy i dozór techniczny",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 149,
@@ -2712,10 +2712,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 24,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 150,
@@ -2729,10 +2729,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 24,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 151,
@@ -2746,10 +2746,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 24,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 152,
@@ -2763,10 +2763,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 24,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Przepisy i dozór techniczny",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 153,
@@ -2780,10 +2780,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 24,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 154,
@@ -2797,10 +2797,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 25,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 155,
@@ -2814,10 +2814,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 25,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Budowa i układy wózka",
     "image": "assets/pages/cz1-strona-025.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 156,
@@ -2831,10 +2831,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 25,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 157,
@@ -2848,10 +2848,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 25,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 158,
@@ -2865,10 +2865,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 25,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 159,
@@ -2882,10 +2882,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 25,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 160,
@@ -2899,10 +2899,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 25,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 161,
@@ -2916,10 +2916,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 26,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 162,
@@ -2933,10 +2933,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 26,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 163,
@@ -2950,10 +2950,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 26,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 164,
@@ -2967,10 +2967,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 26,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 165,
@@ -2984,10 +2984,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 26,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 166,
@@ -3001,10 +3001,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 26,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 167,
@@ -3018,10 +3018,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 27,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Przepisy i dozór techniczny",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 168,
@@ -3035,10 +3035,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 27,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 169,
@@ -3052,10 +3052,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 27,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 170,
@@ -3069,10 +3069,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 27,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 171,
@@ -3086,10 +3086,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 27,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 172,
@@ -3103,10 +3103,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 27,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Przepisy i dozór techniczny",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 173,
@@ -3120,10 +3120,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 27,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 174,
@@ -3137,10 +3137,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 28,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 175,
@@ -3154,10 +3154,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 28,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Przepisy i dozór techniczny",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 176,
@@ -3171,10 +3171,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 28,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 177,
@@ -3188,10 +3188,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 28,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 178,
@@ -3205,10 +3205,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 28,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-028.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 179,
@@ -3222,10 +3222,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 28,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-028.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 180,
@@ -3239,10 +3239,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 29,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 181,
@@ -3256,10 +3256,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 29,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 182,
@@ -3273,10 +3273,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 29,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 183,
@@ -3290,10 +3290,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 29,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Pozostałe zagadnienia",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 184,
@@ -3307,10 +3307,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 29,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 185,
@@ -3324,10 +3324,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 29,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 186,
@@ -3341,10 +3341,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 29,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 187,
@@ -3358,10 +3358,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 30,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 188,
@@ -3375,10 +3375,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 30,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 189,
@@ -3392,10 +3392,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 30,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 190,
@@ -3409,10 +3409,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 30,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 191,
@@ -3426,10 +3426,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 30,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 192,
@@ -3443,10 +3443,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 30,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 193,
@@ -3460,10 +3460,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 30,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 194,
@@ -3477,10 +3477,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 31,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 195,
@@ -3494,10 +3494,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 31,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 196,
@@ -3511,10 +3511,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 31,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 197,
@@ -3528,10 +3528,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 31,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 198,
@@ -3545,10 +3545,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 31,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 199,
@@ -3562,10 +3562,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 31,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 200,
@@ -3579,10 +3579,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 31,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 201,
@@ -3596,10 +3596,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 32,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 202,
@@ -3613,10 +3613,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 32,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 203,
@@ -3630,10 +3630,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 32,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 204,
@@ -3647,10 +3647,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 32,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 205,
@@ -3664,10 +3664,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 32,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 206,
@@ -3681,10 +3681,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 32,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Pozostałe zagadnienia",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 207,
@@ -3698,10 +3698,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 32,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Przepisy i dozór techniczny",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 208,
@@ -3715,10 +3715,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 33,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Przepisy i dozór techniczny",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 209,
@@ -3732,10 +3732,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 33,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Przepisy i dozór techniczny",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 210,
@@ -3749,10 +3749,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 33,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Przepisy i dozór techniczny",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 211,
@@ -3766,10 +3766,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 33,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 212,
@@ -3783,10 +3783,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 33,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 213,
@@ -3800,10 +3800,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 33,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Pozostałe zagadnienia",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 214,
@@ -3817,10 +3817,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 33,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 215,
@@ -3834,10 +3834,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 34,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 216,
@@ -3851,10 +3851,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 34,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 217,
@@ -3868,10 +3868,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 34,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 218,
@@ -3885,10 +3885,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 34,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Pozostałe zagadnienia",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 219,
@@ -3902,10 +3902,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 34,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 220,
@@ -3919,10 +3919,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 34,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Pozostałe zagadnienia",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 221,
@@ -3936,10 +3936,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 34,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 222,
@@ -3953,10 +3953,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 35,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 223,
@@ -3970,10 +3970,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 35,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 224,
@@ -3987,10 +3987,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 35,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 225,
@@ -4004,10 +4004,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 35,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 226,
@@ -4021,10 +4021,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 35,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 227,
@@ -4038,10 +4038,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 35,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 228,
@@ -4055,10 +4055,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 35,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 229,
@@ -4072,10 +4072,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 36,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 230,
@@ -4089,10 +4089,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 36,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 231,
@@ -4106,10 +4106,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 36,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Pozostałe zagadnienia",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 232,
@@ -4123,10 +4123,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 36,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 233,
@@ -4140,10 +4140,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 36,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 234,
@@ -4157,10 +4157,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 36,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 235,
@@ -4174,10 +4174,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 36,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 236,
@@ -4191,10 +4191,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 37,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 237,
@@ -4208,10 +4208,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 37,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 238,
@@ -4225,10 +4225,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 37,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 239,
@@ -4242,10 +4242,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 37,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 240,
@@ -4259,10 +4259,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 37,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 241,
@@ -4276,10 +4276,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 37,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Pozostałe zagadnienia",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 242,
@@ -4293,10 +4293,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 38,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 243,
@@ -4310,10 +4310,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 38,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 244,
@@ -4327,10 +4327,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 38,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 245,
@@ -4344,10 +4344,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 38,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 246,
@@ -4361,10 +4361,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 38,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 247,
@@ -4378,10 +4378,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 38,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "d",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 248,
@@ -4395,10 +4395,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 39,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 249,
@@ -4412,10 +4412,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 39,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "c",
     "category": "Budowa i układy wózka",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 250,
@@ -4429,10 +4429,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 39,
     "needs_illustration": false,
-    "correct": null,
+    "correct": "b",
     "category": "Obsługa i eksploatacja",
     "image": null,
-    "answer_status": "brak"
+    "answer_status": "excel"
   },
   {
     "id": 251,
@@ -4455,7 +4455,8 @@
       "y": 533,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 252,
@@ -4478,7 +4479,8 @@
       "y": 162,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 253,
@@ -4501,7 +4503,8 @@
       "y": 39,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 254,
@@ -4524,7 +4527,8 @@
       "y": 446,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 255,
@@ -4547,7 +4551,8 @@
       "y": 54,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 256,
@@ -4570,7 +4575,8 @@
       "y": 461,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 257,
@@ -4593,7 +4599,8 @@
       "y": 69,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 258,
@@ -4616,7 +4623,8 @@
       "y": 491,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 259,
@@ -4639,7 +4647,8 @@
       "y": 99,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 260,
@@ -4662,7 +4671,8 @@
       "y": 506,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 261,
@@ -4685,7 +4695,8 @@
       "y": 177,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 262,
@@ -4708,7 +4719,8 @@
       "y": 39,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 263,
@@ -4731,7 +4743,8 @@
       "y": 461,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 264,
@@ -4754,7 +4767,8 @@
       "y": 84,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 265,
@@ -4777,7 +4791,8 @@
       "y": 491,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 266,
@@ -4800,7 +4815,8 @@
       "y": 177,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 267,
@@ -4823,7 +4839,8 @@
       "y": 39,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 268,
@@ -4846,7 +4863,8 @@
       "y": 446,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 269,
@@ -4869,7 +4887,8 @@
       "y": 69,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 270,
@@ -4892,7 +4911,8 @@
       "y": 491,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 271,
@@ -4915,7 +4935,8 @@
       "y": 177,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 272,
@@ -4938,7 +4959,8 @@
       "y": 39,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 273,
@@ -4961,7 +4983,8 @@
       "y": 461,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 274,
@@ -4984,7 +5007,8 @@
       "y": 69,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 275,
@@ -5007,7 +5031,8 @@
       "y": 491,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 276,
@@ -5030,7 +5055,8 @@
       "y": 177,
       "width": 477,
       "height": 258
-    }
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 277,
@@ -5053,7 +5079,8 @@
       "y": 567,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 278,
@@ -5076,7 +5103,8 @@
       "y": 144,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 279,
@@ -5099,7 +5127,8 @@
       "y": 504,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 280,
@@ -5122,7 +5151,8 @@
       "y": 66,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 281,
@@ -5145,7 +5175,8 @@
       "y": 425,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 282,
@@ -5168,7 +5199,8 @@
       "y": 21,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 283,
@@ -5191,7 +5223,8 @@
       "y": 380,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 284,
@@ -5214,7 +5247,8 @@
       "y": 21,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 285,
@@ -5237,7 +5271,8 @@
       "y": 380,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 286,
@@ -5260,7 +5295,8 @@
       "y": 21,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 287,
@@ -5283,7 +5319,8 @@
       "y": 380,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 288,
@@ -5306,7 +5343,8 @@
       "y": 21,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 289,
@@ -5329,7 +5367,8 @@
       "y": 380,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 290,
@@ -5352,7 +5391,8 @@
       "y": 21,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 291,
@@ -5375,7 +5415,8 @@
       "y": 380,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 292,
@@ -5398,7 +5439,8 @@
       "y": 21,
       "width": 485,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 293,
@@ -5421,7 +5463,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 294,
@@ -5444,7 +5487,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 295,
@@ -5467,7 +5511,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 296,
@@ -5490,7 +5535,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 297,
@@ -5513,7 +5559,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 298,
@@ -5536,7 +5583,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 299,
@@ -5559,7 +5607,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 300,
@@ -5582,7 +5631,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 301,
@@ -5605,7 +5655,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 302,
@@ -5628,7 +5679,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 303,
@@ -5651,7 +5703,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 304,
@@ -5674,7 +5727,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 305,
@@ -5697,7 +5751,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 306,
@@ -5711,7 +5766,7 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 68,
     "needs_illustration": true,
-    "correct": "b",
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-069.jpg",
     "answer_status": "excel",
@@ -5720,7 +5775,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 307,
@@ -5743,7 +5799,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 308,
@@ -5766,7 +5823,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 309,
@@ -5789,7 +5847,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 310,
@@ -5812,7 +5871,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 311,
@@ -5835,7 +5895,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 312,
@@ -5858,7 +5919,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 313,
@@ -5881,7 +5943,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 314,
@@ -5904,7 +5967,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 315,
@@ -5927,7 +5991,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 316,
@@ -5950,7 +6015,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 317,
@@ -5973,7 +6039,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 318,
@@ -5996,7 +6063,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 319,
@@ -6019,7 +6087,8 @@
       "y": 380,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 320,
@@ -6042,7 +6111,8 @@
       "y": 21,
       "width": 456,
       "height": 220
-    }
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 321,
@@ -6056,10 +6126,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 75,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-075.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 322,
@@ -6073,10 +6144,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 76,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-076.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 323,
@@ -6090,10 +6162,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 76,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-076.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 324,
@@ -6107,10 +6180,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 77,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-077.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 325,
@@ -6124,10 +6198,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 77,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-077.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 326,
@@ -6141,10 +6216,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 78,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-078.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 327,
@@ -6158,10 +6234,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 78,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-078.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 328,
@@ -6175,10 +6252,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 79,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-079.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 329,
@@ -6192,10 +6270,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 79,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-079.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 330,
@@ -6209,10 +6288,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 80,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-080.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 331,
@@ -6226,10 +6306,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 80,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-080.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 332,
@@ -6243,10 +6324,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 81,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-081.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 333,
@@ -6260,10 +6342,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 81,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-081.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 334,
@@ -6277,10 +6360,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 82,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-082.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 335,
@@ -6294,10 +6378,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 82,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-082.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 336,
@@ -6311,10 +6396,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 83,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-083.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 337,
@@ -6328,10 +6414,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 83,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-083.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 338,
@@ -6345,10 +6432,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 84,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-084.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 339,
@@ -6362,10 +6450,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 84,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-084.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 340,
@@ -6379,10 +6468,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 85,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-085.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 341,
@@ -6396,10 +6486,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 85,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-085.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 342,
@@ -6413,10 +6504,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 86,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-086.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 343,
@@ -6430,10 +6522,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 86,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-086.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 344,
@@ -6447,10 +6540,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 87,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-087.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 345,
@@ -6464,10 +6558,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 87,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-087.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 346,
@@ -6481,10 +6576,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 88,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-088.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 347,
@@ -6498,10 +6594,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 88,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-088.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 348,
@@ -6515,10 +6612,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 89,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-089.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 349,
@@ -6532,10 +6630,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 89,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-089.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 350,
@@ -6549,10 +6648,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 90,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-090.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "321-350"
   },
   {
     "id": 351,
@@ -6566,10 +6666,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 90,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-090.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 352,
@@ -6583,10 +6684,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 91,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-091.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 353,
@@ -6600,10 +6702,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 91,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-091.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 354,
@@ -6617,10 +6720,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 92,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-092.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 355,
@@ -6634,10 +6738,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 92,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-092.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 356,
@@ -6651,10 +6756,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 93,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-093.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 357,
@@ -6668,10 +6774,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 93,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-093.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 358,
@@ -6685,10 +6792,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 94,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-094.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 359,
@@ -6702,10 +6810,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 94,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-094.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 360,
@@ -6719,10 +6828,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 95,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-095.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 361,
@@ -6736,10 +6846,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 95,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-095.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 362,
@@ -6753,10 +6864,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 96,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-096.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 363,
@@ -6770,10 +6882,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 96,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-096.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "351-363"
   },
   {
     "id": 364,
@@ -6787,10 +6900,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 97,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-097.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 365,
@@ -6804,10 +6918,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 97,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-097.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 366,
@@ -6821,10 +6936,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 98,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-098.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 367,
@@ -6838,10 +6954,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 98,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-098.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 368,
@@ -6855,10 +6972,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 99,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-099.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 369,
@@ -6872,10 +6990,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 99,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-099.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 370,
@@ -6889,10 +7008,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 99,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-099.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 371,
@@ -6906,10 +7026,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 100,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-100.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 372,
@@ -6923,10 +7044,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 100,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-100.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 373,
@@ -6940,10 +7062,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 100,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-100.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 374,
@@ -6957,10 +7080,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 101,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-101.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 375,
@@ -6974,10 +7098,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 101,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-101.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 376,
@@ -6991,10 +7116,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 102,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-102.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "364-376"
   },
   {
     "id": 377,
@@ -7008,10 +7134,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 102,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-102.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 378,
@@ -7025,10 +7152,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 102,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-102.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 379,
@@ -7042,10 +7170,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 103,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-103.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 380,
@@ -7059,10 +7188,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 103,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-103.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 381,
@@ -7076,10 +7206,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 103,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz1-strona-103.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 382,
@@ -7093,10 +7224,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 104,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-104.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 383,
@@ -7110,10 +7242,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 104,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-104.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 384,
@@ -7127,10 +7260,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 104,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-104.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 385,
@@ -7144,10 +7278,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 105,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-105.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 386,
@@ -7161,10 +7296,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 105,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz1-strona-105.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 387,
@@ -7178,10 +7314,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 1,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-001.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 388,
@@ -7195,10 +7332,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 1,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-001.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 389,
@@ -7212,10 +7350,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 1,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-001.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 390,
@@ -7229,10 +7368,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 1,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-001.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 391,
@@ -7246,10 +7386,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 2,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-002.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 392,
@@ -7263,10 +7404,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 2,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-002.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 393,
@@ -7280,10 +7422,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 2,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz2-strona-002.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 394,
@@ -7297,10 +7440,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 3,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz2-strona-003.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 395,
@@ -7314,10 +7458,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 3,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-003.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 396,
@@ -7331,10 +7476,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 3,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-003.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 397,
@@ -7348,10 +7494,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 4,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-004.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 398,
@@ -7365,10 +7512,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 4,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-004.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 399,
@@ -7382,10 +7530,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 5,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-005.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 400,
@@ -7399,10 +7548,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 5,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-005.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 401,
@@ -7416,10 +7566,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 5,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-005.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 402,
@@ -7433,10 +7584,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 6,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-006.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 403,
@@ -7450,10 +7602,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 6,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-006.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 404,
@@ -7467,10 +7620,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 6,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-006.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 405,
@@ -7484,10 +7638,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 7,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-007.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 406,
@@ -7501,10 +7656,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 7,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz2-strona-007.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 407,
@@ -7518,10 +7674,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 7,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz2-strona-007.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 408,
@@ -7535,10 +7692,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 8,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-008.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 409,
@@ -7552,10 +7710,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 8,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-008.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 410,
@@ -7569,10 +7728,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 8,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-008.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 411,
@@ -7586,10 +7746,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 9,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-009.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 412,
@@ -7603,10 +7764,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 9,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-009.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 413,
@@ -7620,10 +7782,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 10,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-010.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 414,
@@ -7637,10 +7800,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 10,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-010.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 415,
@@ -7654,10 +7818,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 10,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-010.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 416,
@@ -7671,10 +7836,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 11,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-011.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 417,
@@ -7688,10 +7854,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 11,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-011.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 418,
@@ -7705,10 +7872,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 11,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-011.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 419,
@@ -7722,10 +7890,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 12,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-012.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 420,
@@ -7739,10 +7908,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 12,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-012.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 421,
@@ -7756,10 +7926,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 12,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-012.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 422,
@@ -7773,10 +7944,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 13,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-013.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 423,
@@ -7790,10 +7962,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 13,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-013.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "377-423"
   },
   {
     "id": 424,
@@ -7807,10 +7980,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 13,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-013.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 425,
@@ -7824,10 +7998,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 14,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-014.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 426,
@@ -7841,10 +8016,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 14,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-014.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 427,
@@ -7858,10 +8034,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 14,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-014.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 428,
@@ -7875,10 +8052,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 15,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-015.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 429,
@@ -7892,10 +8070,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 15,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-015.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 430,
@@ -7909,10 +8088,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 16,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-016.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 431,
@@ -7926,10 +8106,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 16,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-016.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 432,
@@ -7943,10 +8124,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 17,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-017.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 433,
@@ -7960,10 +8142,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 17,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-017.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 434,
@@ -7977,10 +8160,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 18,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-018.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 435,
@@ -7994,10 +8178,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 18,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-018.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 436,
@@ -8011,10 +8196,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 19,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-019.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 437,
@@ -8028,10 +8214,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 19,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-019.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 438,
@@ -8045,10 +8232,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 20,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-020.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 439,
@@ -8062,10 +8250,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 20,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-020.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 440,
@@ -8079,10 +8268,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 21,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-021.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 441,
@@ -8096,10 +8286,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 21,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-021.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 442,
@@ -8113,10 +8304,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 22,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-022.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 443,
@@ -8130,10 +8322,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 22,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-022.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 444,
@@ -8147,10 +8340,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 23,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-023.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "424-444"
   },
   {
     "id": 445,
@@ -8164,10 +8358,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 23,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-023.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 446,
@@ -8181,10 +8376,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 24,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-024.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 447,
@@ -8198,10 +8394,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 24,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-024.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 448,
@@ -8215,10 +8412,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 25,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-025.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 449,
@@ -8232,10 +8430,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 25,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-025.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 450,
@@ -8249,10 +8448,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 26,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-026.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 451,
@@ -8266,10 +8466,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 26,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-026.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 452,
@@ -8283,10 +8484,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 27,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-027.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 453,
@@ -8300,10 +8502,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 27,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-027.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 454,
@@ -8317,10 +8520,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 28,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-028.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 455,
@@ -8334,10 +8538,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 28,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-028.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 456,
@@ -8351,10 +8556,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 29,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-029.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 457,
@@ -8368,10 +8574,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 29,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-029.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 458,
@@ -8385,10 +8592,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 30,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-030.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 459,
@@ -8402,10 +8610,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 30,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-030.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 460,
@@ -8419,10 +8628,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 31,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-031.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 461,
@@ -8436,10 +8646,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 31,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-031.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 462,
@@ -8453,10 +8664,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 32,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-032.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 463,
@@ -8470,10 +8682,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 32,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-032.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 464,
@@ -8487,10 +8700,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 33,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-033.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 465,
@@ -8504,10 +8718,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 33,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-033.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 466,
@@ -8521,10 +8736,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 34,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-034.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 467,
@@ -8538,10 +8754,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 34,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-034.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 468,
@@ -8555,10 +8772,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 35,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-035.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 469,
@@ -8572,10 +8790,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 36,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-036.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 470,
@@ -8589,10 +8808,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 36,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-036.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 471,
@@ -8606,10 +8826,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 36,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-036.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "445-471"
   },
   {
     "id": 472,
@@ -8623,10 +8844,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 37,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-037.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 473,
@@ -8640,10 +8862,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 37,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-037.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 474,
@@ -8657,10 +8880,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 38,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-038.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 475,
@@ -8674,10 +8898,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 38,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz2-strona-038.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 476,
@@ -8691,10 +8916,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 39,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz2-strona-039.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 477,
@@ -8708,10 +8934,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 39,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-039.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 478,
@@ -8725,10 +8952,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 39,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-039.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 479,
@@ -8742,10 +8970,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 40,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-040.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 480,
@@ -8759,10 +8988,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 41,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-041.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 481,
@@ -8776,10 +9006,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 42,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-042.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 482,
@@ -8793,10 +9024,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 43,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-043.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 483,
@@ -8810,10 +9042,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 44,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-044.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 484,
@@ -8827,10 +9060,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 45,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-045.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 485,
@@ -8844,10 +9078,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 46,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-046.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 486,
@@ -8861,10 +9096,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 47,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-047.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 487,
@@ -8878,10 +9114,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 47,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-047.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 488,
@@ -8895,10 +9132,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 48,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz2-strona-048.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 489,
@@ -8912,10 +9150,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 48,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz2-strona-048.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 490,
@@ -8929,10 +9168,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 49,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-049.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 491,
@@ -8946,10 +9186,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 49,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-049.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 492,
@@ -8963,10 +9204,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 50,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-050.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 493,
@@ -8980,10 +9222,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 50,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-050.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 494,
@@ -8997,10 +9240,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 51,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-051.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 495,
@@ -9014,10 +9258,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 52,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-052.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 496,
@@ -9031,10 +9276,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 53,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-053.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 497,
@@ -9048,10 +9294,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 54,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-054.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "472-497"
   },
   {
     "id": 498,
@@ -9065,10 +9312,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 55,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-055.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 499,
@@ -9082,10 +9330,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 56,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-056.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 500,
@@ -9099,10 +9348,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 56,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-056.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 501,
@@ -9116,10 +9366,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 57,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz2-strona-057.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 502,
@@ -9133,10 +9384,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 57,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz2-strona-057.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 503,
@@ -9150,10 +9402,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 58,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-058.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 504,
@@ -9167,10 +9420,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 58,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-058.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 505,
@@ -9184,10 +9438,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 59,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-059.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 506,
@@ -9201,10 +9456,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 59,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-059.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 507,
@@ -9218,10 +9474,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 60,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-060.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 508,
@@ -9235,10 +9492,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 60,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-060.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 509,
@@ -9252,10 +9510,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 60,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-060.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 510,
@@ -9269,10 +9528,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 61,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-061.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 511,
@@ -9286,10 +9546,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 61,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-061.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 512,
@@ -9303,10 +9564,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 62,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-062.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 513,
@@ -9320,10 +9582,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 62,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz2-strona-062.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 514,
@@ -9337,10 +9600,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 62,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "a",
     "category": "BHP i bezpieczeństwo",
     "image": "assets/pages/cz2-strona-062.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 515,
@@ -9354,10 +9618,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 63,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-063.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 516,
@@ -9371,10 +9636,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 63,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-063.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 517,
@@ -9388,10 +9654,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 64,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-064.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "498-517"
   },
   {
     "id": 518,
@@ -9405,10 +9672,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 64,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-064.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "518-527"
   },
   {
     "id": 519,
@@ -9422,10 +9690,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 64,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-064.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "518-527"
   },
   {
     "id": 520,
@@ -9439,10 +9708,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 65,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-065.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "518-527"
   },
   {
     "id": 521,
@@ -9456,10 +9726,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 65,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-065.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "518-527"
   },
   {
     "id": 522,
@@ -9473,10 +9744,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 66,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-066.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "518-527"
   },
   {
     "id": 523,
@@ -9490,10 +9762,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 66,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-066.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "518-527"
   },
   {
     "id": 524,
@@ -9507,10 +9780,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 67,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-067.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "518-527"
   },
   {
     "id": 525,
@@ -9524,10 +9798,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 67,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-067.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "518-527"
   },
   {
     "id": 526,
@@ -9541,10 +9816,11 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 68,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-068.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "518-527"
   },
   {
     "id": 527,
@@ -9558,9 +9834,10 @@
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_2.pdf",
     "page": 68,
     "needs_illustration": true,
-    "correct": null,
+    "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
     "image": "assets/pages/cz2-strona-068.jpg",
-    "answer_status": "brak"
+    "answer_status": "excel",
+    "udzwig_range": "518-527"
   }
 ]
