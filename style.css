@@ -154,3 +154,10 @@ h1,.question-number,.review-title,.letter{color:var(--navy)}
 .answer.correct,.review-option.correct{background:#eaf5ef}
 .feedback-good{background:#eaf5ef;border-color:#b9d8c8}
 .password-dialog input:focus{outline-color:#167c9128;border-color:#167c91}
+
+/* Kafelki zakresów pytań w trybie nauki */
+.question-ranges{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:-48px 0 26px}
+.range-tile{display:flex;align-items:center;justify-content:center;min-height:58px;padding:12px 8px;border:1px solid #d5e1e4;border-radius:12px;background:#edf4f5;color:#12324a;text-decoration:none;text-align:center;font-weight:800;transition:background .15s ease,border-color .15s ease,transform .15s ease}
+.range-tile:hover{background:#dcebed;border-color:#79aeb5;transform:translateY(-1px)}
+.range-tile.active{background:#12324a;border-color:#12324a;color:#fff;box-shadow:0 3px 10px #12324a25}
+@media(max-width:650px){.question-ranges{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:-48px}.range-tile:last-child{grid-column:span 2}}
