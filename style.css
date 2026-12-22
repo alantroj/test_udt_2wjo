@@ -121,7 +121,7 @@ body.image-open{overflow:hidden}
 .search-input-wrap{position:relative;display:flex;align-items:stretch;width:min(100%,680px)}
 .search-input-wrap input{width:100%;min-width:0;padding-right:94px}
 .search-icon-button,.search-clear-button{position:absolute;top:50%;transform:translateY(-50%);height:38px;min-width:38px;border:0;border-radius:8px;cursor:pointer;font:inherit;font-weight:800;display:grid;place-items:center}
-.search-icon-button{right:7px;background:var(--navy);color:#fff;font-size:25px;line-height:1}
+.search-icon-button{right:7px;background:var(--navy);color:#fff;padding:0;display:flex;align-items:center;justify-content:center;line-height:1}
 .search-icon-button:hover{background:#244f72}
 .search-clear-button{right:51px;background:#e8eef2;color:var(--navy);font-size:25px;line-height:1}
 .search-clear-button:hover{background:#dce5ec}
