@@ -3204,10 +3204,10 @@
     },
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 28,
-    "needs_illustration": true,
+    "needs_illustration": false,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
-    "image": "cz1-strona-028.jpg",
+    "image": null,
     "answer_status": "excel"
   },
   {
