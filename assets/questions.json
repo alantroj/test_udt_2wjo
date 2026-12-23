@@ -6130,7 +6130,13 @@
     "category": "BHP i bezpieczeństwo",
     "image": "cz1-strona-075.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350"
+    "udzwig_range": "321-350",
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 480,
+      "height": 236
+    }
   },
   {
     "id": 322,
@@ -6148,7 +6154,13 @@
     "category": "BHP i bezpieczeństwo",
     "image": "cz1-strona-076.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350"
+    "udzwig_range": "321-350",
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 480,
+      "height": 211
+    }
   },
   {
     "id": 323,
