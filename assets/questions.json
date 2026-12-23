@@ -13,6 +13,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -30,6 +31,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -47,6 +49,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -64,6 +67,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Instrukcja eksploatacji zawiera informacje i wymagania producenta niezbędne do bezpiecznego użytkowania urządzenia, w tym obowiązki obsługującego."
   },
@@ -81,6 +85,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -98,6 +103,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Wskazana odpowiedź odpowiada zasadzie opisanej w pytaniu: jednostki dozoru technicznego. W praktyce należy stosować instrukcję eksploatacji urządzenia i obowiązujące wymagania dozoru technicznego."
   },
@@ -115,6 +121,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Wskazana odpowiedź odpowiada zasadzie opisanej w pytaniu: modernizacja urządzenia technicznego. W praktyce należy stosować instrukcję eksploatacji urządzenia i obowiązujące wymagania dozoru technicznego."
   },
@@ -132,6 +139,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -149,6 +157,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -166,6 +175,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Ustawa o dozorze technicznym wyróżnia dozór pełny, ograniczony i uproszczony. Zakres badań i obowiązków zależy od formy dozoru."
   },
@@ -183,6 +193,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -200,6 +211,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Wskazana odpowiedź odpowiada zasadzie opisanej w pytaniu: decyzja zezwalająca na eksploatację utb nie jest wymagana, jeśli wynik przeglądu konserwacyjnego jest pozytywny. W praktyce należy stosować instrukcję eksploatacji urządzenia i obowiązujące wymagania dozoru technicznego."
   },
@@ -217,6 +229,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -234,6 +247,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -251,6 +265,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Zasada ta ma ograniczyć ryzyko wypadku i ochronić operatora oraz osoby znajdujące się w otoczeniu wózka. W sytuacji zagrożenia należy przerwać pracę i postępować zgodnie z instrukcją oraz procedurami zakładowymi."
   },
@@ -268,6 +283,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -285,6 +301,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -302,6 +319,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -319,6 +337,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -336,6 +355,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -353,6 +373,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -370,6 +391,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Udźwig zależy od konfiguracji wózka, położenia środka ciężkości ładunku, wysokości podnoszenia i zastosowanego osprzętu. Nie wolno przekraczać wartości dopuszczalnej określonej dla danej konfiguracji."
   },
@@ -387,6 +409,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Wskazana odpowiedź odpowiada zasadzie opisanej w pytaniu: jest dopuszczalne, po uzgodnieniu z organem właściwej jednostki dozoru technicznego szczegółowych warunków eksploatacji. W praktyce należy stosować instrukcję eksploatacji urządzenia i obowiązujące wymagania dozoru technicznego."
   },
@@ -404,6 +427,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -421,6 +445,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -438,6 +463,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -455,6 +481,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -472,6 +499,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Badania techniczne wykonuje inspektor właściwej jednostki dozoru technicznego. Ich rodzaj i terminy wynikają z formy dozoru oraz właściwych przepisów."
   },
@@ -489,6 +517,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Badania techniczne wykonuje inspektor właściwej jednostki dozoru technicznego. Ich rodzaj i terminy wynikają z formy dozoru oraz właściwych przepisów."
   },
@@ -506,6 +535,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -523,6 +553,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Wskazana odpowiedź odpowiada zasadzie opisanej w pytaniu: w warunkach technicznych dozoru technicznego. W praktyce należy stosować instrukcję eksploatacji urządzenia i obowiązujące wymagania dozoru technicznego."
   },
@@ -540,6 +571,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -557,6 +589,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Badania techniczne wykonuje inspektor właściwej jednostki dozoru technicznego. Ich rodzaj i terminy wynikają z formy dozoru oraz właściwych przepisów."
   },
@@ -574,6 +607,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -591,6 +625,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -608,6 +643,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -625,6 +661,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Przed rozpoczęciem pracy operator powinien sprawdzić stan techniczny wózka i działanie elementów istotnych dla bezpieczeństwa. Usterki należy zgłosić i nie rozpoczynać pracy niesprawnym urządzeniem."
   },
@@ -642,6 +679,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -659,6 +697,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Przekroczenie udźwigu może doprowadzić do utraty stateczności, przeciążenia konstrukcji lub przewrócenia wózka, dlatego jest niedopuszczalne."
   },
@@ -676,6 +715,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Badania techniczne wykonuje inspektor właściwej jednostki dozoru technicznego. Ich rodzaj i terminy wynikają z formy dozoru oraz właściwych przepisów."
   },
@@ -693,6 +733,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -710,6 +751,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Badania techniczne wykonuje inspektor właściwej jednostki dozoru technicznego. Ich rodzaj i terminy wynikają z formy dozoru oraz właściwych przepisów."
   },
@@ -727,6 +769,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -744,6 +787,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -761,6 +805,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -777,6 +822,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -794,6 +840,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -811,6 +858,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Instrukcja eksploatacji zawiera informacje i wymagania producenta niezbędne do bezpiecznego użytkowania urządzenia, w tym obowiązki obsługującego."
   },
@@ -828,6 +876,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -845,6 +894,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -862,6 +912,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Wskazana odpowiedź odpowiada zasadzie opisanej w pytaniu: wyłącznie z wykorzystaniem urządzeń specjalnie do tego celu zaprojektowanych. W praktyce należy stosować instrukcję eksploatacji urządzenia i obowiązujące wymagania dozoru technicznego."
   },
@@ -879,6 +930,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -896,6 +948,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -913,6 +966,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Przedłużenie zaświadczenia wymaga spełnienia warunku aktywności zawodowej w określonym okresie oraz złożenia wniosku w wymaganym terminie. Nie jest to automatyczne."
   },
@@ -930,6 +984,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Przedłużenie zaświadczenia wymaga spełnienia warunku aktywności zawodowej w określonym okresie oraz złożenia wniosku w wymaganym terminie. Nie jest to automatyczne."
   },
@@ -947,6 +1002,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Udźwig zależy od konfiguracji wózka, położenia środka ciężkości ładunku, wysokości podnoszenia i zastosowanego osprzętu. Nie wolno przekraczać wartości dopuszczalnej określonej dla danej konfiguracji."
   },
@@ -964,6 +1020,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Udźwig opisuje dopuszczalną masę ładunku i dlatego wyraża się go w jednostkach masy, najczęściej kilogramach lub tonach."
   },
@@ -981,6 +1038,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Woda ma gęstość zbliżoną do 1 kg/l, dlatego 1000 litrów waży w przybliżeniu 1000 kg (1 tonę)."
   },
@@ -998,6 +1056,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Gęstość stali wynosi w przybliżeniu 7,8 t/m³, więc metr sześcienny tego materiału waży około 7800 kg."
   },
@@ -1015,6 +1074,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Udźwig zależy od konfiguracji wózka, położenia środka ciężkości ładunku, wysokości podnoszenia i zastosowanego osprzętu. Nie wolno przekraczać wartości dopuszczalnej określonej dla danej konfiguracji."
   },
@@ -1032,6 +1092,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -1049,6 +1110,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Przedłużenie zaświadczenia wymaga spełnienia warunku aktywności zawodowej w określonym okresie oraz złożenia wniosku w wymaganym terminie. Nie jest to automatyczne."
   },
@@ -1066,6 +1128,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -1083,6 +1146,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -1100,6 +1164,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Udźwig zależy od konfiguracji wózka, położenia środka ciężkości ładunku, wysokości podnoszenia i zastosowanego osprzętu. Nie wolno przekraczać wartości dopuszczalnej określonej dla danej konfiguracji."
   },
@@ -1117,6 +1182,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Udźwig zależy od konfiguracji wózka, położenia środka ciężkości ładunku, wysokości podnoszenia i zastosowanego osprzętu. Nie wolno przekraczać wartości dopuszczalnej określonej dla danej konfiguracji."
   },
@@ -1134,6 +1200,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -1151,6 +1218,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -1168,6 +1236,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Badania techniczne wykonuje inspektor właściwej jednostki dozoru technicznego. Ich rodzaj i terminy wynikają z formy dozoru oraz właściwych przepisów."
   },
@@ -1185,6 +1254,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Badania techniczne wykonuje inspektor właściwej jednostki dozoru technicznego. Ich rodzaj i terminy wynikają z formy dozoru oraz właściwych przepisów."
   },
@@ -1202,6 +1272,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Instrukcja eksploatacji zawiera informacje i wymagania producenta niezbędne do bezpiecznego użytkowania urządzenia, w tym obowiązki obsługującego."
   },
@@ -1219,6 +1290,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Instrukcja eksploatacji zawiera informacje i wymagania producenta niezbędne do bezpiecznego użytkowania urządzenia, w tym obowiązki obsługującego."
   },
@@ -1236,6 +1308,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -1253,6 +1326,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Dozór techniczny służy zapewnieniu bezpiecznego funkcjonowania urządzeń. Wymagane decyzje, badania i uprawnienia wynikają z przepisów, a nie z samej deklaracji producenta czy pozytywnego przeglądu konserwacyjnego."
   },
@@ -1270,9 +1344,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": "cz1-strona-012.jpg",
     "answer_status": "excel",
     "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
-    "illustration_index": 0
+    "image_crop": {
+      "x": 52,
+      "y": 269,
+      "width": 104,
+      "height": 92
+    }
   },
   {
     "id": 76,
@@ -1288,9 +1368,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": "cz1-strona-012.jpg",
     "answer_status": "excel",
     "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
-    "illustration_index": 1
+    "image_crop": {
+      "x": 51,
+      "y": 471,
+      "width": 96,
+      "height": 79
+    }
   },
   {
     "id": 77,
@@ -1306,9 +1392,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": "cz1-strona-012.jpg",
     "answer_status": "excel",
     "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
-    "illustration_index": 2
+    "image_crop": {
+      "x": 63,
+      "y": 661,
+      "width": 97,
+      "height": 97
+    }
   },
   {
     "id": 78,
@@ -1321,12 +1413,18 @@
     },
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 12,
-    "needs_illustration": true,
+    "needs_illustration": false,
     "correct": "c",
     "category": "Pozostałe zagadnienia",
+    "image": "cz1-strona-013.jpg",
     "answer_status": "excel",
     "explanation": "Wskazana odpowiedź odpowiada zasadzie opisanej w pytaniu: temperatury cieczy chłodzącej. W praktyce należy stosować instrukcję eksploatacji urządzenia i obowiązujące wymagania dozoru technicznego.",
-    "illustration_index": 3
+    "image_crop": {
+      "x": 125,
+      "y": 77,
+      "width": 110,
+      "height": 46
+    }
   },
   {
     "id": 79,
@@ -1342,9 +1440,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": "cz1-strona-013.jpg",
     "answer_status": "excel",
     "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
-    "illustration_index": 4
+    "image_crop": {
+      "x": 74,
+      "y": 262,
+      "width": 99,
+      "height": 98
+    }
   },
   {
     "id": 80,
@@ -1360,9 +1464,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": "cz1-strona-013.jpg",
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący.",
-    "illustration_index": 5
+    "image_crop": {
+      "x": 84,
+      "y": 466,
+      "width": 152,
+      "height": 71
+    }
   },
   {
     "id": 81,
@@ -1378,9 +1488,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": "cz1-strona-013.jpg",
     "answer_status": "excel",
     "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
-    "illustration_index": 6
+    "image_crop": {
+      "x": 55,
+      "y": 638,
+      "width": 110,
+      "height": 93
+    }
   },
   {
     "id": 82,
@@ -1396,9 +1512,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": "cz1-strona-014.jpg",
     "answer_status": "excel",
     "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
-    "illustration_index": 7
+    "image_crop": {
+      "x": 50,
+      "y": 36,
+      "width": 98,
+      "height": 86
+    }
   },
   {
     "id": 83,
@@ -1414,9 +1536,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": "cz1-strona-014.jpg",
     "answer_status": "excel",
     "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
-    "illustration_index": 8
+    "image_crop": {
+      "x": 51,
+      "y": 226,
+      "width": 98,
+      "height": 95
+    }
   },
   {
     "id": 84,
@@ -1432,9 +1560,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": "cz1-strona-014.jpg",
     "answer_status": "excel",
     "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
-    "illustration_index": 9
+    "image_crop": {
+      "x": 56,
+      "y": 434,
+      "width": 87,
+      "height": 80
+    }
   },
   {
     "id": 85,
@@ -1450,9 +1584,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": "cz1-strona-014.jpg",
     "answer_status": "excel",
     "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta.",
-    "illustration_index": 10
+    "image_crop": {
+      "x": 59,
+      "y": 629,
+      "width": 90,
+      "height": 90
+    }
   },
   {
     "id": 86,
@@ -1468,6 +1608,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
@@ -1485,6 +1626,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Wskazana odpowiedź odpowiada zasadzie opisanej w pytaniu: dopuszczalne obciążenie jednej widły wynoszące 1500 kg w odległości 500 mm od czoła widły. W praktyce należy stosować instrukcję eksploatacji urządzenia i obowiązujące wymagania dozoru technicznego."
   },
@@ -1502,6 +1644,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
@@ -1519,6 +1662,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Oznaczenia kontrolek, piktogramów i dźwigni informują o funkcji danego układu. Operator powinien znać je z instrukcji konkretnego modelu, ponieważ symbole mogą różnić się zależnie od producenta."
   },
@@ -1536,6 +1680,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
@@ -1553,6 +1698,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
@@ -1570,6 +1716,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
@@ -1587,6 +1734,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
@@ -1604,6 +1752,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -1621,6 +1770,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
@@ -1638,6 +1788,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
@@ -1655,6 +1806,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -1672,6 +1824,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -1689,6 +1842,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Opony należy oceniać według wskaźników zużycia przewidzianych przez producenta. Uszkodzenia lub zużycie poniżej granicy dopuszczalnej mogą pogorszyć przyczepność i stabilność wózka."
   },
@@ -1706,6 +1860,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -1723,6 +1878,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Oznaczenie widły określa jej dopuszczalne obciążenie oraz odległość środka ciężkości ładunku od czoła widły. Dla pary jednakowych wideł wartości obciążenia można zsumować, o ile zachowane są warunki producenta."
   },
@@ -1740,6 +1896,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Wskazana odpowiedź odpowiada zasadzie opisanej w pytaniu: tylko przez konserwującego lub zakład posiadający uprawnienia do modernizacji. W praktyce należy stosować instrukcję eksploatacji urządzenia i obowiązujące wymagania dozoru technicznego."
   },
@@ -1757,6 +1914,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
@@ -1774,6 +1932,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Udźwig zależy od konfiguracji wózka, położenia środka ciężkości ładunku, wysokości podnoszenia i zastosowanego osprzętu. Nie wolno przekraczać wartości dopuszczalnej określonej dla danej konfiguracji."
   },
@@ -1791,6 +1950,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
@@ -1808,6 +1968,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Opony należy oceniać według wskaźników zużycia przewidzianych przez producenta. Uszkodzenia lub zużycie poniżej granicy dopuszczalnej mogą pogorszyć przyczepność i stabilność wózka."
   },
@@ -1825,6 +1986,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
@@ -1842,6 +2004,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Udźwig zależy od konfiguracji wózka, położenia środka ciężkości ładunku, wysokości podnoszenia i zastosowanego osprzętu. Nie wolno przekraczać wartości dopuszczalnej określonej dla danej konfiguracji."
   },
@@ -1859,6 +2022,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
@@ -1876,6 +2040,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
@@ -1893,6 +2058,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
@@ -1910,6 +2076,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
@@ -1927,6 +2094,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -1944,6 +2112,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Obsługujący ma obowiązek działać zgodnie z instrukcją eksploatacji, kontrolować stan urządzenia i stosować zasady bezpiecznej pracy. Za zapewnienie właściwej obsługi i konserwacji odpowiada eksploatujący."
   },
@@ -1961,6 +2130,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Zasada ta ma ograniczyć ryzyko wypadku i ochronić operatora oraz osoby znajdujące się w otoczeniu wózka. W sytuacji zagrożenia należy przerwać pracę i postępować zgodnie z instrukcją oraz procedurami zakładowymi."
   },
@@ -1978,6 +2148,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Zasada ta ma ograniczyć ryzyko wypadku i ochronić operatora oraz osoby znajdujące się w otoczeniu wózka. W sytuacji zagrożenia należy przerwać pracę i postępować zgodnie z instrukcją oraz procedurami zakładowymi."
   },
@@ -1995,6 +2166,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
@@ -2012,6 +2184,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Elementy wózka pełnią określone funkcje w układzie napędowym, hydraulicznym lub zabezpieczającym. Znajomość ich działania ułatwia prawidłową obsługę i rozpoznawanie nieprawidłowości."
   },
@@ -2029,6 +2202,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
@@ -2046,6 +2220,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel",
     "explanation": "Układ hydrauliczny wykorzystuje ciśnienie cieczy roboczej do sterowania ruchem mechanizmów. Pompa wytwarza przepływ i ciśnienie, rozdzielacz kieruje strumień, a siłowniki lub silniki wykonują pracę."
   },
@@ -2063,6 +2238,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2079,6 +2255,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2095,6 +2272,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2111,6 +2289,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2127,6 +2306,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2143,6 +2323,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2159,6 +2340,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2175,6 +2357,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2191,6 +2374,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2207,6 +2391,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2223,8 +2408,8 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Pozostałe zagadnienia",
-    "answer_status": "excel",
-    "illustration_index": 11
+    "image": "cz1-strona-021.jpg",
+    "answer_status": "excel"
   },
   {
     "id": 132,
@@ -2240,8 +2425,8 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Budowa i układy wózka",
-    "answer_status": "excel",
-    "illustration_index": 12
+    "image": "cz1-strona-021.jpg",
+    "answer_status": "excel"
   },
   {
     "id": 133,
@@ -2257,6 +2442,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2273,6 +2459,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2289,6 +2476,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2305,6 +2493,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2321,6 +2510,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2337,6 +2527,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2353,6 +2544,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2369,6 +2561,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2385,6 +2578,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2401,6 +2595,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2417,6 +2612,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2433,6 +2629,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2449,6 +2646,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2465,6 +2663,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2481,6 +2680,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2497,6 +2697,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2513,6 +2714,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2529,6 +2731,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2545,6 +2748,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2561,6 +2765,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2577,6 +2782,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2593,6 +2799,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2606,9 +2813,10 @@
     },
     "source": "Przykladowe_pytania_egzminacyjne_wozki_cz_1.pdf",
     "page": 25,
-    "needs_illustration": false,
+    "needs_illustration": true,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": "cz1-strona-025.jpg",
     "answer_status": "excel"
   },
   {
@@ -2625,6 +2833,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2641,6 +2850,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2657,6 +2867,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2673,6 +2884,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2689,6 +2901,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2705,6 +2918,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2721,6 +2935,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2737,6 +2952,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2753,6 +2969,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2769,6 +2986,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2785,6 +3003,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2801,6 +3020,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2817,6 +3037,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2833,6 +3054,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2849,6 +3071,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2865,6 +3088,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2881,6 +3105,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2897,6 +3122,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2913,6 +3139,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2929,6 +3156,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2945,6 +3173,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2961,6 +3190,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2977,6 +3207,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -2993,6 +3224,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3009,6 +3241,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3025,6 +3258,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3041,6 +3275,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3057,6 +3292,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3073,6 +3309,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3089,6 +3326,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3105,6 +3343,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3121,6 +3360,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3137,6 +3377,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3153,6 +3394,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3169,6 +3411,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3185,6 +3428,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3201,6 +3445,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3217,6 +3462,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3233,6 +3479,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3249,6 +3496,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3265,6 +3513,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3281,6 +3530,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3297,6 +3547,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3313,6 +3564,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3329,6 +3581,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3345,6 +3598,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3361,6 +3615,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3377,6 +3632,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3393,6 +3649,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3409,6 +3666,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3425,6 +3683,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3441,6 +3700,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3457,6 +3717,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3473,6 +3734,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3489,6 +3751,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Przepisy i dozór techniczny",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3505,6 +3768,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3521,6 +3785,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3537,6 +3802,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3553,6 +3819,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3569,6 +3836,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3585,6 +3853,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3601,6 +3870,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3617,6 +3887,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3633,6 +3904,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3649,6 +3921,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3665,6 +3938,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3681,6 +3955,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3697,6 +3972,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3713,6 +3989,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3729,6 +4006,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3745,6 +4023,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3761,6 +4040,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3777,6 +4057,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3793,6 +4074,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3809,6 +4091,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3825,6 +4108,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3841,6 +4125,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3857,6 +4142,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3873,6 +4159,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3889,6 +4176,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3905,6 +4193,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3921,6 +4210,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3937,6 +4227,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3953,6 +4244,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3969,6 +4261,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -3985,6 +4278,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Pozostałe zagadnienia",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -4001,6 +4295,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -4017,6 +4312,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -4033,6 +4329,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -4049,6 +4346,7 @@
     "needs_illustration": false,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -4065,6 +4363,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -4081,6 +4380,7 @@
     "needs_illustration": false,
     "correct": "d",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -4097,6 +4397,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -4113,6 +4414,7 @@
     "needs_illustration": false,
     "correct": "c",
     "category": "Budowa i układy wózka",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -4129,6 +4431,7 @@
     "needs_illustration": false,
     "correct": "b",
     "category": "Obsługa i eksploatacja",
+    "image": null,
     "answer_status": "excel"
   },
   {
@@ -4145,9 +4448,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-039.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 13
+    "image_crop": {
+      "x": 30,
+      "y": 533,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 252,
@@ -4163,9 +4472,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-040.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 14
+    "image_crop": {
+      "x": 30,
+      "y": 162,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 253,
@@ -4181,9 +4496,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-041.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 15
+    "image_crop": {
+      "x": 30,
+      "y": 39,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 254,
@@ -4199,9 +4520,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-041.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 16
+    "image_crop": {
+      "x": 30,
+      "y": 446,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 255,
@@ -4217,9 +4544,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-042.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 17
+    "image_crop": {
+      "x": 30,
+      "y": 54,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 256,
@@ -4235,9 +4568,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-042.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 18
+    "image_crop": {
+      "x": 30,
+      "y": 461,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 257,
@@ -4253,9 +4592,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-043.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 19
+    "image_crop": {
+      "x": 30,
+      "y": 69,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 258,
@@ -4271,9 +4616,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-043.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 20
+    "image_crop": {
+      "x": 30,
+      "y": 491,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 259,
@@ -4289,9 +4640,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-044.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 21
+    "image_crop": {
+      "x": 30,
+      "y": 99,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 260,
@@ -4307,9 +4664,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-044.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 22
+    "image_crop": {
+      "x": 30,
+      "y": 506,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 261,
@@ -4325,9 +4688,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-045.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 23
+    "image_crop": {
+      "x": 30,
+      "y": 177,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 262,
@@ -4343,9 +4712,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-046.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 24
+    "image_crop": {
+      "x": 30,
+      "y": 39,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 263,
@@ -4361,9 +4736,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-046.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 25
+    "image_crop": {
+      "x": 30,
+      "y": 461,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 264,
@@ -4379,9 +4760,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-047.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 26
+    "image_crop": {
+      "x": 30,
+      "y": 84,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 265,
@@ -4397,9 +4784,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-047.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 27
+    "image_crop": {
+      "x": 30,
+      "y": 491,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 266,
@@ -4415,9 +4808,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-048.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 28
+    "image_crop": {
+      "x": 30,
+      "y": 177,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 267,
@@ -4433,9 +4832,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-049.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 29
+    "image_crop": {
+      "x": 30,
+      "y": 39,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 268,
@@ -4451,9 +4856,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-049.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 30
+    "image_crop": {
+      "x": 30,
+      "y": 446,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 269,
@@ -4469,9 +4880,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-050.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 31
+    "image_crop": {
+      "x": 30,
+      "y": 69,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 270,
@@ -4487,9 +4904,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-050.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 32
+    "image_crop": {
+      "x": 30,
+      "y": 491,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 271,
@@ -4505,9 +4928,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-051.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 33
+    "image_crop": {
+      "x": 30,
+      "y": 177,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 272,
@@ -4523,9 +4952,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-052.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 34
+    "image_crop": {
+      "x": 30,
+      "y": 39,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 273,
@@ -4541,9 +4976,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-052.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 35
+    "image_crop": {
+      "x": 30,
+      "y": 461,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 274,
@@ -4559,9 +5000,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-053.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 36
+    "image_crop": {
+      "x": 30,
+      "y": 69,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 275,
@@ -4577,9 +5024,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-053.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 37
+    "image_crop": {
+      "x": 30,
+      "y": 491,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 276,
@@ -4595,9 +5048,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-054.jpg",
     "answer_status": "excel",
-    "udzwig_range": "251-276",
-    "illustration_index": 38
+    "image_crop": {
+      "x": 30,
+      "y": 177,
+      "width": 477,
+      "height": 258
+    },
+    "udzwig_range": "251-276"
   },
   {
     "id": 277,
@@ -4613,9 +5072,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-054.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 39
+    "image_crop": {
+      "x": 27,
+      "y": 567,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 278,
@@ -4631,9 +5096,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-055.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 40
+    "image_crop": {
+      "x": 27,
+      "y": 144,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 279,
@@ -4649,9 +5120,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-055.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 41
+    "image_crop": {
+      "x": 27,
+      "y": 504,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 280,
@@ -4667,9 +5144,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-056.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 42
+    "image_crop": {
+      "x": 27,
+      "y": 66,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 281,
@@ -4685,9 +5168,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-056.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 43
+    "image_crop": {
+      "x": 27,
+      "y": 425,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 282,
@@ -4703,9 +5192,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-057.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 44
+    "image_crop": {
+      "x": 27,
+      "y": 21,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 283,
@@ -4721,9 +5216,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-057.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 45
+    "image_crop": {
+      "x": 27,
+      "y": 380,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 284,
@@ -4739,9 +5240,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-058.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 46
+    "image_crop": {
+      "x": 27,
+      "y": 21,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 285,
@@ -4757,9 +5264,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-058.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 47
+    "image_crop": {
+      "x": 27,
+      "y": 380,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 286,
@@ -4775,9 +5288,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-059.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 48
+    "image_crop": {
+      "x": 27,
+      "y": 21,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 287,
@@ -4793,9 +5312,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-059.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 49
+    "image_crop": {
+      "x": 27,
+      "y": 380,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 288,
@@ -4811,9 +5336,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-060.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 50
+    "image_crop": {
+      "x": 27,
+      "y": 21,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 289,
@@ -4829,9 +5360,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-060.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 51
+    "image_crop": {
+      "x": 27,
+      "y": 380,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 290,
@@ -4847,9 +5384,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-061.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 52
+    "image_crop": {
+      "x": 27,
+      "y": 21,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 291,
@@ -4865,9 +5408,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-061.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 53
+    "image_crop": {
+      "x": 27,
+      "y": 380,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 292,
@@ -4883,9 +5432,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-062.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 54
+    "image_crop": {
+      "x": 27,
+      "y": 21,
+      "width": 485,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 293,
@@ -4901,9 +5456,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-062.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 55
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 294,
@@ -4919,9 +5480,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-063.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 56
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 295,
@@ -4937,9 +5504,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-063.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 57
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 296,
@@ -4955,9 +5528,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-064.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 58
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 297,
@@ -4973,9 +5552,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-064.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 59
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 298,
@@ -4991,9 +5576,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-065.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 60
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 299,
@@ -5009,9 +5600,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-065.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 61
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 300,
@@ -5027,9 +5624,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-066.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 62
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 301,
@@ -5045,9 +5648,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-066.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 63
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 302,
@@ -5063,9 +5672,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-067.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 64
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 303,
@@ -5081,9 +5696,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-067.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 65
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 304,
@@ -5099,9 +5720,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-068.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 66
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 305,
@@ -5117,9 +5744,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-068.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 67
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 306,
@@ -5135,9 +5768,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-069.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 68
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 307,
@@ -5153,9 +5792,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-069.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 69
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 308,
@@ -5171,9 +5816,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-070.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 70
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 309,
@@ -5189,9 +5840,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-070.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 71
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 310,
@@ -5207,9 +5864,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-071.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 72
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 311,
@@ -5225,9 +5888,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-071.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 73
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 312,
@@ -5243,9 +5912,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-072.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 74
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 313,
@@ -5261,9 +5936,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-072.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 75
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 314,
@@ -5279,9 +5960,15 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-073.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 76
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 315,
@@ -5297,9 +5984,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-073.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 77
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 316,
@@ -5315,9 +6008,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-074.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 78
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 317,
@@ -5333,9 +6032,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-074.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 79
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 318,
@@ -5351,9 +6056,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-075.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 80
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 319,
@@ -5369,9 +6080,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-075.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 81
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 320,
@@ -5387,9 +6104,15 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-076.jpg",
     "answer_status": "excel",
-    "udzwig_range": "277-320",
-    "illustration_index": 82
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 456,
+      "height": 220
+    },
+    "udzwig_range": "277-320"
   },
   {
     "id": 321,
@@ -5405,9 +6128,15 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-075.jpg",
     "answer_status": "excel",
     "udzwig_range": "321-350",
-    "illustration_index": 83
+    "image_crop": {
+      "x": 28,
+      "y": 21,
+      "width": 480,
+      "height": 236
+    }
   },
   {
     "id": 322,
@@ -5423,9 +6152,15 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-076.jpg",
     "answer_status": "excel",
     "udzwig_range": "321-350",
-    "illustration_index": 84
+    "image_crop": {
+      "x": 28,
+      "y": 380,
+      "width": 480,
+      "height": 211
+    }
   },
   {
     "id": 323,
@@ -5441,9 +6176,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-076.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 85
+    "udzwig_range": "321-350"
   },
   {
     "id": 324,
@@ -5459,9 +6194,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-077.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 86
+    "udzwig_range": "321-350"
   },
   {
     "id": 325,
@@ -5477,9 +6212,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-077.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 87
+    "udzwig_range": "321-350"
   },
   {
     "id": 326,
@@ -5495,9 +6230,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-078.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 88
+    "udzwig_range": "321-350"
   },
   {
     "id": 327,
@@ -5513,9 +6248,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-078.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 89
+    "udzwig_range": "321-350"
   },
   {
     "id": 328,
@@ -5531,9 +6266,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-079.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 90
+    "udzwig_range": "321-350"
   },
   {
     "id": 329,
@@ -5549,9 +6284,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-079.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 91
+    "udzwig_range": "321-350"
   },
   {
     "id": 330,
@@ -5567,9 +6302,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-080.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 92
+    "udzwig_range": "321-350"
   },
   {
     "id": 331,
@@ -5585,9 +6320,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-080.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 93
+    "udzwig_range": "321-350"
   },
   {
     "id": 332,
@@ -5603,9 +6338,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-081.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 94
+    "udzwig_range": "321-350"
   },
   {
     "id": 333,
@@ -5621,9 +6356,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-081.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 95
+    "udzwig_range": "321-350"
   },
   {
     "id": 334,
@@ -5639,9 +6374,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-082.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 96
+    "udzwig_range": "321-350"
   },
   {
     "id": 335,
@@ -5657,9 +6392,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-082.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 97
+    "udzwig_range": "321-350"
   },
   {
     "id": 336,
@@ -5675,9 +6410,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-083.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 98
+    "udzwig_range": "321-350"
   },
   {
     "id": 337,
@@ -5693,9 +6428,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-083.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 99
+    "udzwig_range": "321-350"
   },
   {
     "id": 338,
@@ -5711,9 +6446,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-084.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 100
+    "udzwig_range": "321-350"
   },
   {
     "id": 339,
@@ -5729,9 +6464,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-084.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 101
+    "udzwig_range": "321-350"
   },
   {
     "id": 340,
@@ -5747,9 +6482,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-085.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 102
+    "udzwig_range": "321-350"
   },
   {
     "id": 341,
@@ -5765,9 +6500,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-085.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 103
+    "udzwig_range": "321-350"
   },
   {
     "id": 342,
@@ -5783,9 +6518,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-086.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 104
+    "udzwig_range": "321-350"
   },
   {
     "id": 343,
@@ -5801,9 +6536,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-086.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 105
+    "udzwig_range": "321-350"
   },
   {
     "id": 344,
@@ -5819,9 +6554,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-087.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 106
+    "udzwig_range": "321-350"
   },
   {
     "id": 345,
@@ -5837,9 +6572,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-087.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 107
+    "udzwig_range": "321-350"
   },
   {
     "id": 346,
@@ -5855,9 +6590,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-088.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 108
+    "udzwig_range": "321-350"
   },
   {
     "id": 347,
@@ -5873,9 +6608,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-088.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 109
+    "udzwig_range": "321-350"
   },
   {
     "id": 348,
@@ -5891,9 +6626,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-089.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 110
+    "udzwig_range": "321-350"
   },
   {
     "id": 349,
@@ -5909,9 +6644,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-089.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 111
+    "udzwig_range": "321-350"
   },
   {
     "id": 350,
@@ -5927,9 +6662,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-090.jpg",
     "answer_status": "excel",
-    "udzwig_range": "321-350",
-    "illustration_index": 112
+    "udzwig_range": "321-350"
   },
   {
     "id": 351,
@@ -5945,9 +6680,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-090.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 113
+    "udzwig_range": "351-363"
   },
   {
     "id": 352,
@@ -5963,9 +6698,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-091.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 114
+    "udzwig_range": "351-363"
   },
   {
     "id": 353,
@@ -5981,9 +6716,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-091.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 115
+    "udzwig_range": "351-363"
   },
   {
     "id": 354,
@@ -5999,9 +6734,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-092.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 116
+    "udzwig_range": "351-363"
   },
   {
     "id": 355,
@@ -6017,9 +6752,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-092.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 117
+    "udzwig_range": "351-363"
   },
   {
     "id": 356,
@@ -6035,9 +6770,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-093.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 118
+    "udzwig_range": "351-363"
   },
   {
     "id": 357,
@@ -6053,9 +6788,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-093.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 119
+    "udzwig_range": "351-363"
   },
   {
     "id": 358,
@@ -6071,9 +6806,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-094.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 120
+    "udzwig_range": "351-363"
   },
   {
     "id": 359,
@@ -6089,9 +6824,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-094.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 121
+    "udzwig_range": "351-363"
   },
   {
     "id": 360,
@@ -6107,9 +6842,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-095.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 122
+    "udzwig_range": "351-363"
   },
   {
     "id": 361,
@@ -6125,9 +6860,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-095.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 123
+    "udzwig_range": "351-363"
   },
   {
     "id": 362,
@@ -6143,9 +6878,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-096.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 124
+    "udzwig_range": "351-363"
   },
   {
     "id": 363,
@@ -6161,9 +6896,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-096.jpg",
     "answer_status": "excel",
-    "udzwig_range": "351-363",
-    "illustration_index": 125
+    "udzwig_range": "351-363"
   },
   {
     "id": 364,
@@ -6179,9 +6914,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-097.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 126
+    "udzwig_range": "364-376"
   },
   {
     "id": 365,
@@ -6197,9 +6932,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-097.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 127
+    "udzwig_range": "364-376"
   },
   {
     "id": 366,
@@ -6215,9 +6950,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-098.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 128
+    "udzwig_range": "364-376"
   },
   {
     "id": 367,
@@ -6233,9 +6968,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-098.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 129
+    "udzwig_range": "364-376"
   },
   {
     "id": 368,
@@ -6251,9 +6986,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-099.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 130
+    "udzwig_range": "364-376"
   },
   {
     "id": 369,
@@ -6269,9 +7004,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-099.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 131
+    "udzwig_range": "364-376"
   },
   {
     "id": 370,
@@ -6287,9 +7022,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-099.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 132
+    "udzwig_range": "364-376"
   },
   {
     "id": 371,
@@ -6305,9 +7040,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-100.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 133
+    "udzwig_range": "364-376"
   },
   {
     "id": 372,
@@ -6323,9 +7058,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-100.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 134
+    "udzwig_range": "364-376"
   },
   {
     "id": 373,
@@ -6341,9 +7076,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-100.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 135
+    "udzwig_range": "364-376"
   },
   {
     "id": 374,
@@ -6359,9 +7094,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-101.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 136
+    "udzwig_range": "364-376"
   },
   {
     "id": 375,
@@ -6377,9 +7112,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-101.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 137
+    "udzwig_range": "364-376"
   },
   {
     "id": 376,
@@ -6395,9 +7130,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-102.jpg",
     "answer_status": "excel",
-    "udzwig_range": "364-376",
-    "illustration_index": 138
+    "udzwig_range": "364-376"
   },
   {
     "id": 377,
@@ -6413,9 +7148,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-102.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 139
+    "udzwig_range": "377-423"
   },
   {
     "id": 378,
@@ -6431,9 +7166,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-102.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 140
+    "udzwig_range": "377-423"
   },
   {
     "id": 379,
@@ -6449,9 +7184,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-103.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 141
+    "udzwig_range": "377-423"
   },
   {
     "id": 380,
@@ -6467,9 +7202,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-103.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 142
+    "udzwig_range": "377-423"
   },
   {
     "id": 381,
@@ -6485,9 +7220,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz1-strona-103.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 143
+    "udzwig_range": "377-423"
   },
   {
     "id": 382,
@@ -6503,9 +7238,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-104.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 144
+    "udzwig_range": "377-423"
   },
   {
     "id": 383,
@@ -6521,9 +7256,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-104.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 145
+    "udzwig_range": "377-423"
   },
   {
     "id": 384,
@@ -6539,9 +7274,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-104.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 146
+    "udzwig_range": "377-423"
   },
   {
     "id": 385,
@@ -6557,9 +7292,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-105.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 147
+    "udzwig_range": "377-423"
   },
   {
     "id": 386,
@@ -6575,9 +7310,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz1-strona-105.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 148
+    "udzwig_range": "377-423"
   },
   {
     "id": 387,
@@ -6593,9 +7328,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-001.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 149
+    "udzwig_range": "377-423"
   },
   {
     "id": 388,
@@ -6611,9 +7346,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-001.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 150
+    "udzwig_range": "377-423"
   },
   {
     "id": 389,
@@ -6629,9 +7364,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-001.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 151
+    "udzwig_range": "377-423"
   },
   {
     "id": 390,
@@ -6647,9 +7382,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-001.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 152
+    "udzwig_range": "377-423"
   },
   {
     "id": 391,
@@ -6665,9 +7400,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-002.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 153
+    "udzwig_range": "377-423"
   },
   {
     "id": 392,
@@ -6683,9 +7418,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-002.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 154
+    "udzwig_range": "377-423"
   },
   {
     "id": 393,
@@ -6701,9 +7436,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz2-strona-002.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 155
+    "udzwig_range": "377-423"
   },
   {
     "id": 394,
@@ -6719,9 +7454,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz2-strona-003.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 156
+    "udzwig_range": "377-423"
   },
   {
     "id": 395,
@@ -6737,9 +7472,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-003.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 157
+    "udzwig_range": "377-423"
   },
   {
     "id": 396,
@@ -6755,9 +7490,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-003.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 158
+    "udzwig_range": "377-423"
   },
   {
     "id": 397,
@@ -6773,9 +7508,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-004.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 159
+    "udzwig_range": "377-423"
   },
   {
     "id": 398,
@@ -6791,9 +7526,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-004.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 160
+    "udzwig_range": "377-423"
   },
   {
     "id": 399,
@@ -6809,9 +7544,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-005.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 161
+    "udzwig_range": "377-423"
   },
   {
     "id": 400,
@@ -6827,9 +7562,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-005.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 162
+    "udzwig_range": "377-423"
   },
   {
     "id": 401,
@@ -6845,9 +7580,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-005.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 163
+    "udzwig_range": "377-423"
   },
   {
     "id": 402,
@@ -6863,9 +7598,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-006.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 164
+    "udzwig_range": "377-423"
   },
   {
     "id": 403,
@@ -6881,9 +7616,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-006.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 165
+    "udzwig_range": "377-423"
   },
   {
     "id": 404,
@@ -6899,9 +7634,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-006.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 166
+    "udzwig_range": "377-423"
   },
   {
     "id": 405,
@@ -6917,9 +7652,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-007.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 167
+    "udzwig_range": "377-423"
   },
   {
     "id": 406,
@@ -6935,9 +7670,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz2-strona-007.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 168
+    "udzwig_range": "377-423"
   },
   {
     "id": 407,
@@ -6953,9 +7688,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz2-strona-007.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 169
+    "udzwig_range": "377-423"
   },
   {
     "id": 408,
@@ -6971,9 +7706,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-008.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 170
+    "udzwig_range": "377-423"
   },
   {
     "id": 409,
@@ -6989,9 +7724,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-008.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 171
+    "udzwig_range": "377-423"
   },
   {
     "id": 410,
@@ -7007,9 +7742,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-008.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 172
+    "udzwig_range": "377-423"
   },
   {
     "id": 411,
@@ -7025,9 +7760,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-009.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 173
+    "udzwig_range": "377-423"
   },
   {
     "id": 412,
@@ -7043,9 +7778,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-009.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 174
+    "udzwig_range": "377-423"
   },
   {
     "id": 413,
@@ -7061,9 +7796,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-010.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 175
+    "udzwig_range": "377-423"
   },
   {
     "id": 414,
@@ -7079,9 +7814,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-010.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 176
+    "udzwig_range": "377-423"
   },
   {
     "id": 415,
@@ -7097,9 +7832,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-010.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 177
+    "udzwig_range": "377-423"
   },
   {
     "id": 416,
@@ -7115,9 +7850,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-011.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 178
+    "udzwig_range": "377-423"
   },
   {
     "id": 417,
@@ -7133,9 +7868,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-011.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 179
+    "udzwig_range": "377-423"
   },
   {
     "id": 418,
@@ -7151,9 +7886,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-011.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 180
+    "udzwig_range": "377-423"
   },
   {
     "id": 419,
@@ -7169,9 +7904,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-012.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 181
+    "udzwig_range": "377-423"
   },
   {
     "id": 420,
@@ -7187,9 +7922,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-012.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 182
+    "udzwig_range": "377-423"
   },
   {
     "id": 421,
@@ -7205,9 +7940,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-012.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 183
+    "udzwig_range": "377-423"
   },
   {
     "id": 422,
@@ -7223,9 +7958,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-013.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 184
+    "udzwig_range": "377-423"
   },
   {
     "id": 423,
@@ -7241,9 +7976,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-013.jpg",
     "answer_status": "excel",
-    "udzwig_range": "377-423",
-    "illustration_index": 185
+    "udzwig_range": "377-423"
   },
   {
     "id": 424,
@@ -7259,9 +7994,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-013.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 186
+    "udzwig_range": "424-444"
   },
   {
     "id": 425,
@@ -7277,9 +8012,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-014.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 187
+    "udzwig_range": "424-444"
   },
   {
     "id": 426,
@@ -7295,9 +8030,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-014.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 188
+    "udzwig_range": "424-444"
   },
   {
     "id": 427,
@@ -7313,9 +8048,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-014.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 189
+    "udzwig_range": "424-444"
   },
   {
     "id": 428,
@@ -7331,9 +8066,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-015.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 190
+    "udzwig_range": "424-444"
   },
   {
     "id": 429,
@@ -7349,9 +8084,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-015.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 191
+    "udzwig_range": "424-444"
   },
   {
     "id": 430,
@@ -7367,9 +8102,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-016.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 192
+    "udzwig_range": "424-444"
   },
   {
     "id": 431,
@@ -7385,9 +8120,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-016.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 193
+    "udzwig_range": "424-444"
   },
   {
     "id": 432,
@@ -7403,9 +8138,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-017.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 194
+    "udzwig_range": "424-444"
   },
   {
     "id": 433,
@@ -7421,9 +8156,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-017.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 195
+    "udzwig_range": "424-444"
   },
   {
     "id": 434,
@@ -7439,9 +8174,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-018.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 196
+    "udzwig_range": "424-444"
   },
   {
     "id": 435,
@@ -7457,9 +8192,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-018.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 197
+    "udzwig_range": "424-444"
   },
   {
     "id": 436,
@@ -7475,9 +8210,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-019.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 198
+    "udzwig_range": "424-444"
   },
   {
     "id": 437,
@@ -7493,9 +8228,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-019.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 199
+    "udzwig_range": "424-444"
   },
   {
     "id": 438,
@@ -7511,9 +8246,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-020.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 200
+    "udzwig_range": "424-444"
   },
   {
     "id": 439,
@@ -7529,9 +8264,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-020.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 201
+    "udzwig_range": "424-444"
   },
   {
     "id": 440,
@@ -7547,9 +8282,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-021.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 202
+    "udzwig_range": "424-444"
   },
   {
     "id": 441,
@@ -7565,9 +8300,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-021.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 203
+    "udzwig_range": "424-444"
   },
   {
     "id": 442,
@@ -7583,9 +8318,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-022.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 204
+    "udzwig_range": "424-444"
   },
   {
     "id": 443,
@@ -7601,9 +8336,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-022.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 205
+    "udzwig_range": "424-444"
   },
   {
     "id": 444,
@@ -7619,9 +8354,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-023.jpg",
     "answer_status": "excel",
-    "udzwig_range": "424-444",
-    "illustration_index": 206
+    "udzwig_range": "424-444"
   },
   {
     "id": 445,
@@ -7637,9 +8372,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-023.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 207
+    "udzwig_range": "445-471"
   },
   {
     "id": 446,
@@ -7655,9 +8390,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-024.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 208
+    "udzwig_range": "445-471"
   },
   {
     "id": 447,
@@ -7673,9 +8408,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-024.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 209
+    "udzwig_range": "445-471"
   },
   {
     "id": 448,
@@ -7691,9 +8426,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-025.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 210
+    "udzwig_range": "445-471"
   },
   {
     "id": 449,
@@ -7709,9 +8444,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-025.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 211
+    "udzwig_range": "445-471"
   },
   {
     "id": 450,
@@ -7727,9 +8462,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-026.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 212
+    "udzwig_range": "445-471"
   },
   {
     "id": 451,
@@ -7745,9 +8480,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-026.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 213
+    "udzwig_range": "445-471"
   },
   {
     "id": 452,
@@ -7763,9 +8498,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-027.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 214
+    "udzwig_range": "445-471"
   },
   {
     "id": 453,
@@ -7781,9 +8516,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-027.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 215
+    "udzwig_range": "445-471"
   },
   {
     "id": 454,
@@ -7799,9 +8534,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-028.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 216
+    "udzwig_range": "445-471"
   },
   {
     "id": 455,
@@ -7817,9 +8552,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-028.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 217
+    "udzwig_range": "445-471"
   },
   {
     "id": 456,
@@ -7835,9 +8570,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-029.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 218
+    "udzwig_range": "445-471"
   },
   {
     "id": 457,
@@ -7853,9 +8588,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-029.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 219
+    "udzwig_range": "445-471"
   },
   {
     "id": 458,
@@ -7871,9 +8606,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-030.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 220
+    "udzwig_range": "445-471"
   },
   {
     "id": 459,
@@ -7889,9 +8624,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-030.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 221
+    "udzwig_range": "445-471"
   },
   {
     "id": 460,
@@ -7907,9 +8642,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-031.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 222
+    "udzwig_range": "445-471"
   },
   {
     "id": 461,
@@ -7925,9 +8660,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-031.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 223
+    "udzwig_range": "445-471"
   },
   {
     "id": 462,
@@ -7943,9 +8678,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-032.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 224
+    "udzwig_range": "445-471"
   },
   {
     "id": 463,
@@ -7961,9 +8696,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-032.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 225
+    "udzwig_range": "445-471"
   },
   {
     "id": 464,
@@ -7979,9 +8714,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-033.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 226
+    "udzwig_range": "445-471"
   },
   {
     "id": 465,
@@ -7997,9 +8732,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-033.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 227
+    "udzwig_range": "445-471"
   },
   {
     "id": 466,
@@ -8015,9 +8750,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-034.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 228
+    "udzwig_range": "445-471"
   },
   {
     "id": 467,
@@ -8033,9 +8768,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-034.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 229
+    "udzwig_range": "445-471"
   },
   {
     "id": 468,
@@ -8051,9 +8786,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-035.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 230
+    "udzwig_range": "445-471"
   },
   {
     "id": 469,
@@ -8069,9 +8804,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-036.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 231
+    "udzwig_range": "445-471"
   },
   {
     "id": 470,
@@ -8087,9 +8822,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-036.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 232
+    "udzwig_range": "445-471"
   },
   {
     "id": 471,
@@ -8105,9 +8840,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-036.jpg",
     "answer_status": "excel",
-    "udzwig_range": "445-471",
-    "illustration_index": 233
+    "udzwig_range": "445-471"
   },
   {
     "id": 472,
@@ -8123,9 +8858,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-037.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 234
+    "udzwig_range": "472-497"
   },
   {
     "id": 473,
@@ -8141,9 +8876,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-037.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 235
+    "udzwig_range": "472-497"
   },
   {
     "id": 474,
@@ -8159,9 +8894,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-038.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 236
+    "udzwig_range": "472-497"
   },
   {
     "id": 475,
@@ -8177,9 +8912,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz2-strona-038.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 237
+    "udzwig_range": "472-497"
   },
   {
     "id": 476,
@@ -8195,9 +8930,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz2-strona-039.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 238
+    "udzwig_range": "472-497"
   },
   {
     "id": 477,
@@ -8213,9 +8948,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-039.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 239
+    "udzwig_range": "472-497"
   },
   {
     "id": 478,
@@ -8231,9 +8966,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-039.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 240
+    "udzwig_range": "472-497"
   },
   {
     "id": 479,
@@ -8249,9 +8984,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-040.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 241
+    "udzwig_range": "472-497"
   },
   {
     "id": 480,
@@ -8267,9 +9002,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-041.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 242
+    "udzwig_range": "472-497"
   },
   {
     "id": 481,
@@ -8285,9 +9020,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-042.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 243
+    "udzwig_range": "472-497"
   },
   {
     "id": 482,
@@ -8303,9 +9038,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-043.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 244
+    "udzwig_range": "472-497"
   },
   {
     "id": 483,
@@ -8321,9 +9056,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-044.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 245
+    "udzwig_range": "472-497"
   },
   {
     "id": 484,
@@ -8339,9 +9074,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-045.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 246
+    "udzwig_range": "472-497"
   },
   {
     "id": 485,
@@ -8357,9 +9092,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-046.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 247
+    "udzwig_range": "472-497"
   },
   {
     "id": 486,
@@ -8375,9 +9110,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-047.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 248
+    "udzwig_range": "472-497"
   },
   {
     "id": 487,
@@ -8393,9 +9128,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-047.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 249
+    "udzwig_range": "472-497"
   },
   {
     "id": 488,
@@ -8411,9 +9146,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz2-strona-048.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 250
+    "udzwig_range": "472-497"
   },
   {
     "id": 489,
@@ -8429,9 +9164,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz2-strona-048.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 251
+    "udzwig_range": "472-497"
   },
   {
     "id": 490,
@@ -8447,9 +9182,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-049.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 252
+    "udzwig_range": "472-497"
   },
   {
     "id": 491,
@@ -8465,9 +9200,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-049.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 253
+    "udzwig_range": "472-497"
   },
   {
     "id": 492,
@@ -8483,9 +9218,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-050.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 254
+    "udzwig_range": "472-497"
   },
   {
     "id": 493,
@@ -8501,9 +9236,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-050.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 255
+    "udzwig_range": "472-497"
   },
   {
     "id": 494,
@@ -8519,9 +9254,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-051.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 256
+    "udzwig_range": "472-497"
   },
   {
     "id": 495,
@@ -8537,9 +9272,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-052.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 257
+    "udzwig_range": "472-497"
   },
   {
     "id": 496,
@@ -8555,9 +9290,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-053.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 258
+    "udzwig_range": "472-497"
   },
   {
     "id": 497,
@@ -8573,9 +9308,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-054.jpg",
     "answer_status": "excel",
-    "udzwig_range": "472-497",
-    "illustration_index": 259
+    "udzwig_range": "472-497"
   },
   {
     "id": 498,
@@ -8591,9 +9326,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-055.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 260
+    "udzwig_range": "498-517"
   },
   {
     "id": 499,
@@ -8609,9 +9344,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-056.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 261
+    "udzwig_range": "498-517"
   },
   {
     "id": 500,
@@ -8627,9 +9362,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-056.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 262
+    "udzwig_range": "498-517"
   },
   {
     "id": 501,
@@ -8645,9 +9380,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz2-strona-057.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 263
+    "udzwig_range": "498-517"
   },
   {
     "id": 502,
@@ -8663,9 +9398,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz2-strona-057.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 264
+    "udzwig_range": "498-517"
   },
   {
     "id": 503,
@@ -8681,9 +9416,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-058.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 265
+    "udzwig_range": "498-517"
   },
   {
     "id": 504,
@@ -8699,9 +9434,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-058.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 266
+    "udzwig_range": "498-517"
   },
   {
     "id": 505,
@@ -8717,9 +9452,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-059.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 267
+    "udzwig_range": "498-517"
   },
   {
     "id": 506,
@@ -8735,9 +9470,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-059.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 268
+    "udzwig_range": "498-517"
   },
   {
     "id": 507,
@@ -8753,9 +9488,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-060.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 269
+    "udzwig_range": "498-517"
   },
   {
     "id": 508,
@@ -8771,9 +9506,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-060.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 270
+    "udzwig_range": "498-517"
   },
   {
     "id": 509,
@@ -8789,9 +9524,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-060.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 271
+    "udzwig_range": "498-517"
   },
   {
     "id": 510,
@@ -8807,9 +9542,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-061.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 272
+    "udzwig_range": "498-517"
   },
   {
     "id": 511,
@@ -8825,9 +9560,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-061.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 273
+    "udzwig_range": "498-517"
   },
   {
     "id": 512,
@@ -8843,9 +9578,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-062.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 274
+    "udzwig_range": "498-517"
   },
   {
     "id": 513,
@@ -8861,9 +9596,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz2-strona-062.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 275
+    "udzwig_range": "498-517"
   },
   {
     "id": 514,
@@ -8879,9 +9614,9 @@
     "needs_illustration": true,
     "correct": "a",
     "category": "BHP i bezpieczeństwo",
+    "image": "cz2-strona-062.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 276
+    "udzwig_range": "498-517"
   },
   {
     "id": 515,
@@ -8897,9 +9632,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-063.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 277
+    "udzwig_range": "498-517"
   },
   {
     "id": 516,
@@ -8915,9 +9650,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-063.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 278
+    "udzwig_range": "498-517"
   },
   {
     "id": 517,
@@ -8933,9 +9668,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-064.jpg",
     "answer_status": "excel",
-    "udzwig_range": "498-517",
-    "illustration_index": 279
+    "udzwig_range": "498-517"
   },
   {
     "id": 518,
@@ -8951,9 +9686,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-064.jpg",
     "answer_status": "excel",
-    "udzwig_range": "518-527",
-    "illustration_index": 280
+    "udzwig_range": "518-527"
   },
   {
     "id": 519,
@@ -8969,9 +9704,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-064.jpg",
     "answer_status": "excel",
-    "udzwig_range": "518-527",
-    "illustration_index": 281
+    "udzwig_range": "518-527"
   },
   {
     "id": 520,
@@ -8987,9 +9722,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-065.jpg",
     "answer_status": "excel",
-    "udzwig_range": "518-527",
-    "illustration_index": 282
+    "udzwig_range": "518-527"
   },
   {
     "id": 521,
@@ -9005,9 +9740,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-065.jpg",
     "answer_status": "excel",
-    "udzwig_range": "518-527",
-    "illustration_index": 283
+    "udzwig_range": "518-527"
   },
   {
     "id": 522,
@@ -9023,9 +9758,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-066.jpg",
     "answer_status": "excel",
-    "udzwig_range": "518-527",
-    "illustration_index": 284
+    "udzwig_range": "518-527"
   },
   {
     "id": 523,
@@ -9041,9 +9776,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-066.jpg",
     "answer_status": "excel",
-    "udzwig_range": "518-527",
-    "illustration_index": 285
+    "udzwig_range": "518-527"
   },
   {
     "id": 524,
@@ -9059,9 +9794,9 @@
     "needs_illustration": true,
     "correct": "d",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-067.jpg",
     "answer_status": "excel",
-    "udzwig_range": "518-527",
-    "illustration_index": 286
+    "udzwig_range": "518-527"
   },
   {
     "id": 525,
@@ -9077,9 +9812,9 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-067.jpg",
     "answer_status": "excel",
-    "udzwig_range": "518-527",
-    "illustration_index": 287
+    "udzwig_range": "518-527"
   },
   {
     "id": 526,
@@ -9095,9 +9830,9 @@
     "needs_illustration": true,
     "correct": "c",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-068.jpg",
     "answer_status": "excel",
-    "udzwig_range": "518-527",
-    "illustration_index": 288
+    "udzwig_range": "518-527"
   },
   {
     "id": 527,
@@ -9113,8 +9848,8 @@
     "needs_illustration": true,
     "correct": "b",
     "category": "Ładunki, udźwig i stateczność",
+    "image": "cz2-strona-068.jpg",
     "answer_status": "excel",
-    "udzwig_range": "518-527",
-    "illustration_index": 289
+    "udzwig_range": "518-527"
   }
 ]
